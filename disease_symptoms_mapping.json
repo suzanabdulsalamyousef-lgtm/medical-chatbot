@@ -1,0 +1,1729 @@
+{
+  "Influenza": {
+    "symptoms": [
+      "fever",
+      "cough",
+      "headache",
+      "fatigue",
+      "muscle aches",
+      "sore throat"
+    ],
+    "category": "respiratory",
+    "description": "Viral infection of the respiratory system",
+    "treatment": "Rest, fluids, and over-the-counter pain relievers"
+  },
+  "COVID-19": {
+    "symptoms": [
+      "fever",
+      "cough",
+      "fatigue",
+      "loss of taste",
+      "loss of smell",
+      "headache"
+    ],
+    "category": "respiratory",
+    "description": "Coronavirus respiratory illness",
+    "treatment": "Rest, isolation, and symptom management"
+  },
+  "Common Cold": {
+    "symptoms": [
+      "runny nose",
+      "sore throat",
+      "cough",
+      "sneezing",
+      "headache"
+    ],
+    "category": "respiratory",
+    "description": "Mild viral infection of upper respiratory tract",
+    "treatment": "Rest, fluids, and over-the-counter cold medicines"
+  },
+  "Pneumonia": {
+    "symptoms": [
+      "fever",
+      "cough",
+      "chest pain",
+      "shortness of breath",
+      "fatigue",
+      "chills"
+    ],
+    "category": "respiratory",
+    "description": "Infection that inflames air sacs in lungs",
+    "treatment": "Antibiotics, rest, and fluids"
+  },
+  "Bronchitis": {
+    "symptoms": [
+      "cough",
+      "fatigue",
+      "shortness of breath",
+      "chest discomfort",
+      "fever"
+    ],
+    "category": "respiratory",
+    "description": "Inflammation of bronchial tubes",
+    "treatment": "Rest, fluids, and cough medicine"
+  },
+  "Asthma": {
+    "symptoms": [
+      "wheezing",
+      "shortness of breath",
+      "cough",
+      "chest tightness"
+    ],
+    "category": "respiratory",
+    "description": "Chronic condition affecting airways",
+    "treatment": "Inhalers and avoiding triggers"
+  },
+  "Sinusitis": {
+    "symptoms": [
+      "headache",
+      "facial pain",
+      "nasal congestion",
+      "fever",
+      "fatigue"
+    ],
+    "category": "respiratory",
+    "description": "Inflammation of sinuses",
+    "treatment": "Nasal sprays, antibiotics if bacterial"
+  },
+  "Strep Throat": {
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "headache",
+      "swollen lymph nodes",
+      "difficulty swallowing"
+    ],
+    "category": "respiratory",
+    "description": "Bacterial infection causing throat inflammation",
+    "treatment": "Antibiotics and pain relievers"
+  },
+  "Tonsillitis": {
+    "symptoms": [
+      "sore throat",
+      "fever",
+      "difficulty swallowing",
+      "swollen glands"
+    ],
+    "category": "respiratory",
+    "description": "Inflammation of tonsils",
+    "treatment": "Antibiotics or tonsillectomy in severe cases"
+  },
+  "Gastroenteritis": {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "stomach pain",
+      "fever",
+      "headache"
+    ],
+    "category": "digestive",
+    "description": "Inflammation of stomach and intestines",
+    "treatment": "Fluids, rest, and bland diet"
+  },
+  "Food Poisoning": {
+    "symptoms": [
+      "nausea",
+      "vomiting",
+      "diarrhea",
+      "stomach pain",
+      "fever",
+      "chills"
+    ],
+    "category": "digestive",
+    "description": "Illness from contaminated food",
+    "treatment": "Fluids and rest; severe cases need medical attention"
+  },
+  "Irritable Bowel Syndrome": {
+    "symptoms": [
+      "stomach pain",
+      "bloating",
+      "diarrhea",
+      "constipation",
+      "gas"
+    ],
+    "category": "digestive",
+    "description": "Chronic condition affecting large intestine",
+    "treatment": "Dietary changes and stress management"
+  },
+  "GERD": {
+    "symptoms": [
+      "heartburn",
+      "chest pain",
+      "difficulty swallowing",
+      "regurgitation"
+    ],
+    "category": "digestive",
+    "description": "Gastroesophageal reflux disease",
+    "treatment": "Antacids and lifestyle changes"
+  },
+  "Peptic Ulcer": {
+    "symptoms": [
+      "stomach pain",
+      "heartburn",
+      "nausea",
+      "bloating"
+    ],
+    "category": "digestive",
+    "description": "Sores lining the stomach",
+    "treatment": "Antibiotics and acid reducers"
+  },
+  "Gallstones": {
+    "symptoms": [
+      "stomach pain",
+      "nausea",
+      "vomiting",
+      "fever",
+      "jaundice"
+    ],
+    "category": "digestive",
+    "description": "Hard deposits in gallbladder",
+    "treatment": "Surgery to remove gallbladder"
+  },
+  "Appendicitis": {
+    "symptoms": [
+      "stomach pain",
+      "nausea",
+      "vomiting",
+      "fever",
+      "loss of appetite"
+    ],
+    "category": "digestive",
+    "description": "Inflammation of appendix",
+    "treatment": "Emergency surgery"
+  },
+  "Migraine": {
+    "symptoms": [
+      "headache",
+      "nausea",
+      "vomiting",
+      "light sensitivity",
+      "throbbing pain"
+    ],
+    "category": "neurological",
+    "description": "Intense, debilitating headaches",
+    "treatment": "Pain relievers and dark quiet room"
+  },
+  "Tension Headache": {
+    "symptoms": [
+      "headache",
+      "neck pain",
+      "scalp tenderness"
+    ],
+    "category": "neurological",
+    "description": "Common type of headache",
+    "treatment": "Over-the-counter pain relievers"
+  },
+  "Epilepsy": {
+    "symptoms": [
+      "seizures",
+      "confusion",
+      "loss of consciousness"
+    ],
+    "category": "neurological",
+    "description": "Neurological disorder causing seizures",
+    "treatment": "Anti-seizure medications"
+  },
+  "Stroke": {
+    "symptoms": [
+      "weakness",
+      "paralysis",
+      "difficulty speaking",
+      "vision problems",
+      "headache"
+    ],
+    "category": "neurological",
+    "description": "Interruption of blood supply to brain",
+    "treatment": "Emergency medical treatment"
+  },
+  "Eczema": {
+    "symptoms": [
+      "rash",
+      "itching",
+      "dry skin",
+      "redness",
+      "swelling"
+    ],
+    "category": "dermatological",
+    "description": "Inflammatory skin condition",
+    "treatment": "Moisturizers and steroid creams"
+  },
+  "Psoriasis": {
+    "symptoms": [
+      "rash",
+      "itching",
+      "scaly skin",
+      "redness",
+      "swelling"
+    ],
+    "category": "dermatological",
+    "description": "Autoimmune skin disease",
+    "treatment": "Topical treatments and light therapy"
+  },
+  "Shingles": {
+    "symptoms": [
+      "rash",
+      "pain",
+      "itching",
+      "fever",
+      "headache",
+      "blisters"
+    ],
+    "category": "dermatological",
+    "description": "Viral infection causing painful rash",
+    "treatment": "Antiviral drugs and pain relievers"
+  },
+  "Rheumatoid Arthritis": {
+    "symptoms": [
+      "joint pain",
+      "swelling",
+      "stiffness",
+      "fatigue",
+      "fever"
+    ],
+    "category": "musculoskeletal",
+    "description": "Autoimmune inflammatory arthritis",
+    "treatment": "Anti-inflammatory drugs and physical therapy"
+  },
+  "Osteoarthritis": {
+    "symptoms": [
+      "joint pain",
+      "stiffness",
+      "swelling",
+      "loss of flexibility"
+    ],
+    "category": "musculoskeletal",
+    "description": "Degenerative joint disease",
+    "treatment": "Pain relievers and exercise"
+  },
+  "Gout": {
+    "symptoms": [
+      "joint pain",
+      "swelling",
+      "redness",
+      "warmth",
+      "tenderness"
+    ],
+    "category": "musculoskeletal",
+    "description": "Form of arthritis from uric acid buildup",
+    "treatment": "Anti-inflammatory drugs and diet changes"
+  },
+  "Lupus": {
+    "symptoms": [
+      "fatigue",
+      "joint pain",
+      "rash",
+      "fever",
+      "swelling"
+    ],
+    "category": "musculoskeletal",
+    "description": "Autoimmune inflammatory disease",
+    "treatment": "Immunosuppressants and anti-inflammatories"
+  },
+  "Fibromyalgia": {
+    "symptoms": [
+      "pain",
+      "fatigue",
+      "sleep problems",
+      "memory issues"
+    ],
+    "category": "musculoskeletal",
+    "description": "Chronic pain condition",
+    "treatment": "Pain management and lifestyle changes"
+  },
+  "Heart Attack": {
+    "symptoms": [
+      "chest pain",
+      "shortness of breath",
+      "nausea",
+      "cold sweat",
+      "fatigue"
+    ],
+    "category": "cardiovascular",
+    "description": "Blockage of blood flow to heart",
+    "treatment": "Emergency medical treatment"
+  },
+  "High Blood Pressure": {
+    "symptoms": [
+      "headache",
+      "dizziness",
+      "chest pain",
+      "vision problems"
+    ],
+    "category": "cardiovascular",
+    "description": "Chronic hypertension",
+    "treatment": "Medication and lifestyle changes"
+  },
+  "UTI": {
+    "symptoms": [
+      "painful urination",
+      "frequent urination",
+      "blood in urine",
+      "pelvic pain"
+    ],
+    "category": "urinary",
+    "description": "Urinary tract infection",
+    "treatment": "Antibiotics"
+  },
+  "Kidney Stones": {
+    "symptoms": [
+      "pain",
+      "blood in urine",
+      "nausea",
+      "vomiting",
+      "fever"
+    ],
+    "category": "urinary",
+    "description": "Hard deposits in kidneys",
+    "treatment": "Pain management and possible surgery"
+  },
+  "Type 1 Diabetes": {
+    "symptoms": [
+      "frequent urination",
+      "thirst",
+      "hunger",
+      "weight loss",
+      "fatigue"
+    ],
+    "category": "endocrine",
+    "description": "Body doesn't produce insulin",
+    "treatment": "Insulin therapy"
+  },
+  "Type 2 Diabetes": {
+    "symptoms": [
+      "frequent urination",
+      "thirst",
+      "hunger",
+      "fatigue",
+      "blurred vision"
+    ],
+    "category": "endocrine",
+    "description": "Body resists insulin",
+    "treatment": "Medication and lifestyle changes"
+  },
+  "Hyperthyroidism": {
+    "symptoms": [
+      "weight loss",
+      "rapid heartbeat",
+      "anxiety",
+      "tremor",
+      "sweating"
+    ],
+    "category": "endocrine",
+    "description": "Overactive thyroid",
+    "treatment": "Anti-thyroid medications"
+  },
+  "Hypothyroidism": {
+    "symptoms": [
+      "fatigue",
+      "weight gain",
+      "cold sensitivity",
+      "dry skin"
+    ],
+    "category": "endocrine",
+    "description": "Underactive thyroid",
+    "treatment": "Thyroid hormone replacement"
+  },
+  "Anemia": {
+    "symptoms": [
+      "inflammation of mouth (stomatitis) or tongue (glossitis)",
+      "rapid breathing",
+      "loss of muscle control (in B12 deficiency)",
+      "dry, brittle, or ridged nails",
+      "tinnitus (ringing in ears)",
+      "feeling faint or dizzy",
+      "angina pectoris (chest pain with choking sensation)",
+      "swelling of hands and feet",
+      "loss of appetite",
+      "thirst",
+      "confusion, depression (in pernicious anemia)",
+      "sweating",
+      "shortness of breath",
+      "insomnia",
+      "soreness or burning of tongue (in B12 deficiency)",
+      "yellow-blue color blindness (in B12 deficiency)",
+      "weight loss (in B12 deficiency)",
+      "pale skin",
+      "pain (in hemolytic anemia)",
+      "dizziness",
+      "loss of sensation in legs, hands, and feet (in B12 deficiency)",
+      "shock (in hemolytic anemia)",
+      "headache",
+      "inability to concentrate, memory loss",
+      "unexplained bleeding or bruising",
+      "run-down feeling",
+      "lack of color in creases of palm, gums, nail beds, or lining of eyelids",
+      "weakness",
+      "problems with movement or balance (in pernicious anemia)",
+      "sores in mouth, throat, or rectum",
+      "pasty or sallow skin",
+      "weakness and fatigue",
+      "irregular heartbeat",
+      "fatigue",
+      "tingling in hands and feet (in pernicious anemia)",
+      "cravings for ice, paint, or dirt"
+    ],
+    "category": "hematological",
+    "description": "Low red blood cell count",
+    "treatment": "Iron supplements and diet changes"
+  },
+  "Mononucleosis": {
+    "symptoms": [
+      "fatigue",
+      "fever",
+      "sore throat",
+      "swollen glands",
+      "headache"
+    ],
+    "category": "infectious",
+    "description": "Viral infection (Epstein-Barr)",
+    "treatment": "Rest and fluids"
+  },
+  "Depression": {
+    "symptoms": [
+      "sadness",
+      "fatigue",
+      "sleep problems",
+      "appetite changes",
+      "anxiety"
+    ],
+    "category": "psychological",
+    "description": "Mood disorder",
+    "treatment": "Therapy and antidepressants"
+  },
+  "Anxiety Disorder": {
+    "symptoms": [
+      "anxiety",
+      "restlessness",
+      "fatigue",
+      "sleep problems",
+      "panic"
+    ],
+    "category": "psychological",
+    "description": "Excessive worry and fear",
+    "treatment": "Therapy and anti-anxiety medications"
+  },
+  "Abdominal wall defects": {
+    "symptoms": [
+      "protruding stomach or intestines at birth",
+      "bulging at base of umbilical cord",
+      "viscera visible outside abdominal cavity",
+      "may be detected by prenatal ultrasound"
+    ],
+    "category": "congenital",
+    "description": "Birth defects that allow the stomach or intestines to protrude through the abdominal wall. This occurs when the umbilical opening is too large or develops improperly during fetal development.",
+    "treatment": "Surgical repair to place organs back into the abdominal cavity. The procedure is generally not complicated unless there are other anomalies present. In cases of large defects, fitting all viscera into the small abdominal cavity may be challenging."
+  },
+  "Abscess": {
+    "symptoms": [
+      "pain",
+      "swelling",
+      "redness",
+      "heat in affected area",
+      "fever",
+      "chills",
+      "general discomfort",
+      "pus accumulation"
+    ],
+    "category": "infectious",
+    "description": "An enclosed collection of liquefied tissue (pus) resulting from the body's defensive reaction to foreign material, usually bacterial infection. It can occur anywhere in the body and represents the last stage of tissue infection.",
+    "treatment": "Surgical drainage of pus is the primary treatment, often combined with antibiotics. Hot compresses may help superficial abscesses 'ripen' and drain spontaneously. In some cases, contrast hydrotherapy or homeopathic remedies like Silica and Hepar sulphuris may be used. Prompt treatment of infections can prevent abscess formation."
+  },
+  "Achalasia": {
+    "symptoms": [
+      "difficulty swallowing (dysphagia)",
+      "chest pain",
+      "heartburn",
+      "difficulty belching",
+      "nighttime cough",
+      "recurrent pneumonia",
+      "sensation of food getting stuck in esophagus"
+    ],
+    "category": "gastrointestinal",
+    "description": "A disorder of the esophagus where the lower esophageal sphincter fails to relax during swallowing, preventing food from entering the stomach. Caused by degeneration of nerve cells that control the sphincter, possibly due to autoimmune disease or infection.",
+    "treatment": "Balloon dilation to force the sphincter open (70% effective). Botulinum toxin injections to paralyze the muscle (symptoms return in 1-2 years). Esophagomyotomy surgery to cut the sphincter muscle. Drug therapy with nifedipine (calcium-channel blocker) for symptom relief."
+  },
+  "Achondroplasia": {
+    "symptoms": [
+      "abnormally short arms and legs",
+      "normal-sized trunk with disproportionately large head",
+      "scooped out nose bridge (saddle nose)",
+      "abnormal lower back curvature (sway back)",
+      "prominent forehead",
+      "narrowed spinal canal",
+      "recurrent middle ear infections",
+      "potential hearing loss",
+      "possible hydrocephalus (fluid accumulation in brain)"
+    ],
+    "category": "genetic",
+    "description": "The most common form of dwarfism, caused by a genetic defect affecting bone growth. Cartilage fails to properly convert to bone, resulting in shortened limbs while the trunk and head develop normally. It is usually diagnosed at birth due to characteristic appearance.",
+    "treatment": "No treatment to reverse the condition. Management focuses on complications: antibiotics for ear infections, monitoring for nerve compression, treatment of hydrocephalus if present, and possible surgical intervention for bowed legs or spinal abnormalities. Genetic counseling is recommended for affected individuals and their families."
+  },
+  "Acne": {
+    "symptoms": [
+      "whiteheads (closed plugged pores)",
+      "blackheads (open plugged pores)",
+      "papules (small red tender bumps)",
+      "pustules (pimples with pus at tips)",
+      "nodules (large painful solid lumps)",
+      "cysts (deep painful pus-filled lesions)",
+      "scarring",
+      "skin inflammation",
+      "pain and tenderness in affected areas"
+    ],
+    "category": "dermatological",
+    "description": "A common skin disease characterized by pimples on the face, chest, and back. Occurs when pores become clogged with oil, dead skin cells, and bacteria. Affects nearly 85% of people between ages 12-25 and up to 20% of women. Caused by hormonal changes, especially during puberty when increased androgens cause excess sebum production.",
+    "treatment": "Topical treatments: tretinoin, benzoyl peroxide, salicylic acid, antibiotics (erythromycin, clindamycin). Oral medications: antibiotics (tetracycline, minocycline), isotretinoin for severe cases, anti-androgens for women, oral contraceptives. Procedures: comedone extraction, chemical peels, dermabrasion, corticosteroid injections, collagen injections for scars. Alternative treatments include dietary changes, herbal supplements (burdock root, milk thistle), and avoiding triggers."
+  },
+  "Acoustic neuroma": {
+    "symptoms": [
+      "hearing loss (gradual or sudden)",
+      "tinnitus (ringing in the ear)",
+      "vertigo (spinning sensation)",
+      "dysequilibrium (balance difficulties)",
+      "facial numbness or pain",
+      "facial weakness or paralysis",
+      "headaches",
+      "difficulty walking (gait ataxia)",
+      "tremors",
+      "nausea and vomiting (in advanced cases)"
+    ],
+    "category": "neurological",
+    "description": "A benign tumor that develops on the vestibulocochlear nerve (eighth cranial nerve), which connects the inner ear to the brain. It arises from Schwann cells of the myelin sheath and is also called vestibular schwannoma. Usually slow-growing, it can cause progressive hearing loss and balance problems. Bilateral acoustic neuromas are associated with Neurofibromatosis Type 2 (NF2), a hereditary condition.",
+    "treatment": "Three main options: 1) Microsurgery to remove the tumor (most common, 4-7 days hospitalization, 4-6 weeks recovery). 2) Stereotactic radiation therapy (radiosurgery) for small to medium tumors. 3) Observation with periodic MRI monitoring for small asymptomatic tumors, especially in elderly patients. Treatment choice depends on tumor size, patient age, symptoms, and hearing preservation goals."
+  },
+  "Acrocyanosis": {
+    "symptoms": [
+      "persistent bluish discoloration of hands and feet",
+      "cold extremities",
+      "sweaty palms and soles",
+      "localized swelling",
+      "symptoms worsen with cold temperatures",
+      "symptoms improve with warmth",
+      "absence of pain (painless condition)"
+    ],
+    "category": "cardiovascular",
+    "description": "A benign vascular disorder characterized by decreased oxygen delivery to the extremities, causing the hands and feet to turn blue. Caused by persistent constriction or spasm of small blood vessels near the skin surface, resulting in reduced blood flow. More common in women and primarily a cosmetic concern, though patients may experience discomfort from cold, sweaty extremities.",
+    "treatment": "Often untreated as condition is benign. Calcium channel blockers and alpha-one antagonists can reduce symptoms in most cases. Vasodilator drugs may be effective in some patients. Symptomatic treatment for excessive sweating may be required. Surgical sympathectomy is rarely performed. Patients are advised to keep extremities warm and avoid cold exposure, which worsens symptoms."
+  },
+  "Acromegaly and gigantism": {
+    "symptoms": [
+      "enlarged hands and feet (thick and doughy)",
+      "coarsening of facial features",
+      "prominent jaw and forehead",
+      "widely spaced teeth",
+      "enlarged tongue",
+      "deep, hollow-sounding voice",
+      "heavy sweating",
+      "oily skin",
+      "increased coarse body hair",
+      "skin tags",
+      "headaches",
+      "arthritis",
+      "tingling or burning sensations in extremities",
+      "muscle weakness",
+      "high blood pressure",
+      "diabetes or impaired glucose processing",
+      "kidney stones",
+      "gallstones",
+      "thyroid swelling",
+      "vision changes",
+      "menstrual irregularities in women",
+      "decreased libido"
+    ],
+    "category": "endocrine",
+    "description": "A hormonal disorder caused by excessive production of growth hormone (GH) from the pituitary gland. When it occurs in children before bone growth plates close, it causes gigantism (exceptional height). When it occurs in adults after bone growth has stopped, it causes acromegaly (enlargement of bones and soft tissues). Usually caused by a benign pituitary adenoma. Symptoms develop gradually over many years, often delaying diagnosis until middle age.",
+    "treatment": "First-line treatment is surgical removal of the pituitary adenoma (transsphenoidal surgery). Medical therapy includes bromocriptine (oral) and octreotide (injections) to reduce GH production, usually lifelong. Radiation therapy to the pituitary may be used for patients who cannot undergo surgery, though effects may take up to 10 years. Regular monitoring and treatment of complications (diabetes, hypertension, cardiovascular disease) is essential. With treatment, patients can achieve normal life expectancy."
+  },
+  "Actinomycosis": {
+    "symptoms": [
+      "slowly enlarging hard red lump",
+      "draining sinus tracts to skin surface",
+      "fever (in some cases)",
+      "lumpy appearance in jaw region (cervicofacial form)",
+      "can affect chest, abdomen, pelvis, heart, or brain",
+      "symptoms may mimic tuberculosis or cancer in advanced cases"
+    ],
+    "category": "infectious",
+    "description": "A rare bacterial infection caused by Actinomyces israelii, normally present in the mouth but can cause disease when entering tissues through injury. Most common in head and neck region (50% of cases, called 'lumpy jaw'), followed by chest (15%), abdomen (20%), and other areas. Three times more common in men. Characterized by slowly enlarging lumps that may form draining sinus tracts to the skin.",
+    "treatment": "Difficult to treat due to dense tissue location. Requires combination of: 1) Surgical drainage or removal of infected tissue, 2) High-dose intravenous penicillin for 2-6 weeks followed by 6-12 months of oral penicillin, 3) Alternative antibiotics: tetracycline, clindamycin, or erythromycin for penicillin-allergic patients, 4) Hyperbaric oxygen therapy may be used as adjunct treatment. Complete antibiotic course essential to prevent recurrence."
+  },
+  "Acute kidney failure": {
+    "symptoms": [
+      "edema (puffiness/swelling in face, hands, feet)",
+      "decreased urine output",
+      "fatigue and exhaustion",
+      "nausea",
+      "high blood pressure (hypertension)",
+      "headaches",
+      "itching skin",
+      "bad breath or ammonia taste in mouth",
+      "lower back pain",
+      "foamy or bloody urine",
+      "anemia",
+      "bone and joint pain",
+      "frequent urination"
+    ],
+    "category": "renal",
+    "description": "A sudden and temporary condition where the kidneys lose their ability to filter waste products from the blood. Can be caused by prerenal factors (dehydration, hemorrhage, heart failure), postrenal factors (urinary tract obstruction, kidney stones), or intrarenal factors (direct kidney damage from drugs, infection, or inflammation). Unlike chronic kidney failure, this condition is potentially reversible with prompt treatment.",
+    "treatment": "Treatment focuses on addressing the underlying cause: fluid replacement for dehydration, blood transfusions for hemorrhage, medications for infections, or surgery for obstructions. Renal replacement therapy may be necessary including hemodialysis (3-4 hour sessions several times weekly), hemofiltration (continuous for critically ill patients), or peritoneal dialysis (using abdominal lining as filter). Prognosis is good with early intervention; up to 90% recover completely, though 10% may progress to chronic kidney failure requiring long-term dialysis or transplantation."
+  },
+  "Acute lymphangitis": {
+    "symptoms": [
+      "painful red streaks below skin surface",
+      "redness and swelling in affected area",
+      "fever (100-104°F / 38-40°C)",
+      "chills",
+      "muscle aches",
+      "headache",
+      "loss of appetite",
+      "general ill feeling (malaise)",
+      "blistering of affected skin",
+      "pus-filled abscess formation (if untreated)",
+      "cellulitis (infection of deeper skin layers)"
+    ],
+    "category": "infectious",
+    "description": "A bacterial infection of the lymphatic vessels, most commonly caused by Streptococcus pyogenes (Group A streptococcus). Bacteria enter through breaks in skin (cuts, scratches, insect bites, surgical wounds) and rapidly multiply within lymphatic vessels, causing characteristic red streaks visible beneath the skin. Can rapidly progress to septicemia (blood poisoning) if untreated. Patients with history of mastectomy, coronary bypass surgery, or recurrent lymphangitis are at increased risk.",
+    "treatment": "Immediate high-dose intravenous antibiotics, typically penicillin (effective against growing streptococci). Clindamycin may be added to eliminate resting streptococci. Broad-spectrum antibiotics may be used if causative organism unknown. Hospitalization required for IV antibiotics and close monitoring. Pain relievers (aspirin) and anti-inflammatory medications for symptom relief. Surgical drainage of any abscesses that form. Prognosis excellent with early treatment; untreated cases may lead to tissue destruction requiring plastic surgery or fatal septicemia."
+  },
+  "Acute poststreptococcal glomerulonephritis": {
+    "symptoms": [
+      "edema (fluid accumulation and swelling)",
+      "facial swelling around eyes (initially)",
+      "leg swelling",
+      "low urine output (oliguria)",
+      "blood in urine (hematuria)",
+      "protein in urine (proteinuria)",
+      "high blood pressure",
+      "joint pain or stiffness"
+    ],
+    "category": "renal",
+    "description": "An inflammatory disease of the kidney glomeruli (filtering units) that occurs 1-6 weeks after a streptococcal infection such as strep throat or skin infection. Caused by immune complexes formed from antibodies against streptococcal bacteria becoming trapped in kidney tubules, leading to inflammation and impaired filtration. Affects about 1 in 10,000 people, most common in boys aged 3-7 years.",
+    "treatment": "Symptomatic treatment: bed rest, fluid and salt restriction. Antibiotics to eliminate any remaining streptococcal bacteria. Antihypertensive medications to control high blood pressure. Diuretics to reduce fluid retention and swelling. Kidney dialysis rarely needed. Prognosis excellent: 95% of children and 70% of adults recover fully within weeks to months. Prevention through prompt treatment of streptococcal infections with appropriate antibiotics."
+  },
+  "Acute stress disorder": {
+    "symptoms": [
+      "dissociative symptoms: emotional detachment",
+      "temporary memory loss",
+      "depersonalization (feeling body is unreal)",
+      "derealization (perceiving environment as unreal)",
+      "anxiety",
+      "irritability",
+      "physical restlessness",
+      "sleep problems",
+      "difficulty concentrating",
+      "easily startled",
+      "avoidance of trauma reminders"
+    ],
+    "category": "psychiatric",
+    "description": "An anxiety disorder occurring within one month of exposure to a traumatic event (rape, mugging, combat, natural disasters). Characterized by a combination of dissociative and anxiety symptoms that significantly impair normal functioning. Duration of symptoms ranges from 2 days to 4 weeks. If symptoms persist beyond one month, diagnosis may change to PTSD. Introduced as a diagnostic category in 1994 to differentiate time-limited reactions from post-traumatic stress disorder.",
+    "treatment": "Combination of antidepressant medications and short-term psychotherapy. Alternative treatments include acupuncture, meditation, breathing exercises, and yoga. Homeopathic treatment and herbal medicine may help rebalance the patient on physical, mental, and emotional levels. Early intervention within weeks of trauma improves prognosis and may prevent progression to PTSD or major depressive disorder. Without treatment, patients at increased risk for substance abuse and depression."
+  },
+  "Addiction": {
+    "symptoms": [
+      "loss of willpower and control over substance/behavior",
+      "tolerance (need for increasing doses)",
+      "withdrawal symptoms upon quitting",
+      "preoccupation with obtaining and using substance",
+      "continued use despite harmful consequences",
+      "unmanageable lifestyle",
+      "frequent relapse",
+      "changes in brain structure and function"
+    ],
+    "category": "psychiatric",
+    "description": "A chronic, progressive syndrome characterized by dependence on a substance (alcohol, drugs, tobacco) or behavior (gambling, shopping, eating, sexual activity) that the person feels powerless to stop. Considered a brain disease involving persistent changes in brain structure and function. Affects millions worldwide with enormous economic and health costs. Includes substance addictions and process addictions (mood-altering behaviors). Often requires multiple attempts at quitting before success.",
+    "treatment": "Combination of medical and social approaches: 1) Medical: hospital treatment for withdrawal management, anti-addiction medications (methadone, naltrexone). 2) Psychological: individual and group psychotherapy. 3) Social: 12-step programs (Alcoholics Anonymous, Narcotics Anonymous) proven effective regardless of religious beliefs. Alternative treatments: acupuncture for withdrawal symptoms, homeopathy, meditation, yoga, reiki healing for process addictions. Prevention through stable family environment and education programs. Prognosis varies by substance and individual; polydrug users have poorest outcomes."
+  },
+  "Addison's disease": {
+    "symptoms": [
+      "chronic fatigue and loss of energy",
+      "decreased appetite",
+      "nausea and vomiting",
+      "diarrhea",
+      "abdominal pain",
+      "weight loss",
+      "muscle weakness",
+      "dizziness when standing",
+      "dehydration",
+      "darkened skin (hyperpigmentation) - appears tanned or bronzed",
+      "dark freckling",
+      "darkening of mouth, vagina, rectum lining",
+      "dark pigmentation around nipples",
+      "low blood pressure",
+      "salt craving",
+      "depression and irritability",
+      "loss of pubic and underarm hair in women",
+      "menstrual irregularities"
+    ],
+    "category": "endocrine",
+    "description": "A rare disorder (affecting 4 in 100,000 people) where the adrenal cortex fails to produce sufficient cortisol and aldosterone. Most commonly caused by autoimmune destruction (70% of cases), tuberculosis (20%), or fungal infections. Symptoms typically appear only after 90% of adrenal cortex is destroyed. Can present as acute adrenal crisis (Addisonian crisis) with severe pain, vomiting, blood pressure drop, and unconsciousness - a life-threatening emergency.",
+    "treatment": "Lifelong hormone replacement therapy: oral hydrocortisone (cortisol replacement) and fludrocortisone (aldosterone replacement). During acute adrenal crisis: intravenous hydrocortisone, fluid resuscitation, and electrolyte balancing. Dosage must be doubled during infections or injuries. With proper treatment, patients can enjoy normal life expectancy. Without treatment, constant risk of life-threatening adrenal crisis. Requires regular monitoring and adjustment of hormone replacement doses."
+  },
+  "Adenoid hyperplasia": {
+    "symptoms": [
+      "nasal obstruction and mouth breathing",
+      "snoring",
+      "sleep-disordered breathing",
+      "recurrent middle ear infections (otitis media)",
+      "speech problems (hyponasal speech)",
+      "difficulty swallowing (dysphagia)",
+      "chronic runny nose",
+      "fever during acute infections",
+      "enlarged lymph nodes under jaw",
+      "sore throat (during acute tonsillitis)",
+      "general discomfort"
+    ],
+    "category": "otolaryngological",
+    "description": "Overenlargement of the adenoids (lymph glands located above the back of the mouth, behind the palate). Most common in children as lymphoid tissue naturally grows during mid-childhood then recedes. Can be caused by normal growth pattern or repeated infections (colds, strep throat, mononucleosis). Enlarged adenoids can obstruct nasal breathing and eustachian tubes, leading to mouth breathing and recurrent ear infections. Part of Waldeyer's ring (with tonsils) that guards against pathogens entering through mouth and nose.",
+    "treatment": "Often resolves spontaneously as child grows. Watchful waiting with treatment of acute infections using antibiotics. Warm saline gargles for acute tonsillitis. Surgical removal (adenoidectomy, often combined with tonsillectomy T&A) reserved for cases with significant obstruction or recurrent infections. Alternative treatments include herbal remedies to support immune function and identification/elimination of food allergies that may contribute to recurrent infections. Keeping eustachian tubes open is important for optimal function."
+  },
+  "Adenovirus infections": {
+    "symptoms": [
+      "fever",
+      "cough",
+      "runny nose",
+      "sore throat (pharyngitis)",
+      "conjunctivitis (red, inflamed eyes)",
+      "watery eyes",
+      "diarrhea (watery stools)",
+      "ear infections",
+      "swollen lymph glands in neck",
+      "headache",
+      "chills",
+      "weakness",
+      "bloody urine (hemorrhagic cystitis in children)",
+      "eye pain and blurred vision (in keratoconjunctivitis)"
+    ],
+    "category": "infectious",
+    "description": "A group of DNA viruses (47 types, half cause human disease) responsible for 3-5% of acute respiratory infections in children and 2% in adults. Most common in infants, children, military recruits, and institutional settings. Can cause multiple clinical syndromes: upper respiratory infections, pharyngoconjunctival fever, acute diarrhea, hemorrhagic cystitis, and epidemic keratoconjunctivitis. Infections most common fall to spring. Most children infected by school age; adults have acquired immunity.",
+    "treatment": "Supportive care: bed rest, fever reducers (acetaminophen, avoid aspirin in children due to Reye's syndrome risk). Eye infections may benefit from topical corticosteroids. Hospitalization for severe infant pneumonia and epidemic keratoconjunctivitis (to prevent blindness). No effective antiviral drugs available. Prevention through handwashing, avoiding infected individuals, and sterilizing eye instruments. Vaccine (types 4 and 7) available for military recruits only. Prognosis excellent with full recovery; rarely fatal."
+  },
+  "Adjustment disorders": {
+    "symptoms": [
+      "hopelessness",
+      "sadness",
+      "excessive crying",
+      "anxiety",
+      "worry",
+      "headaches",
+      "stomachaches",
+      "social withdrawal",
+      "inhibition",
+      "truancy (school avoidance)",
+      "vandalism",
+      "reckless driving",
+      "fighting",
+      "destructive acts",
+      "impaired social functioning",
+      "impaired work or school performance"
+    ],
+    "category": "psychiatric",
+    "description": "A psychological reaction to an identifiable stressful event or situation, developing within three months of the stressor and typically resolving within six months after the stressor ends. Multiple subtypes based on predominant symptoms: with depression, with anxiety, mixed anxiety and depression, with conduct disturbances, mixed emotional and conduct disturbances, or unspecified. More common than PTSD and distinct from it (PTSD involves life-threatening events). Can affect anyone regardless of age, gender, or background.",
+    "treatment": "Psychotherapy (counseling) is treatment of choice - short-term focus on resolving immediate problem and developing coping skills. Family or couples therapy may be helpful in some cases. Anti-anxiety medications rarely used short-term for severe anxiety or insomnia. Self-help groups for specific stressors (divorce, job loss) provide valuable social support and accelerate recovery. Prognosis excellent with complete recovery expected, especially with good social support and no prior psychiatric history."
+  },
+  "Adrenal gland cancer": {
+    "symptoms": {
+      "adrenocortical carcinoma": [
+        "progressive weight gain",
+        "rounding of face (moon face)",
+        "high blood pressure (hypertension)",
+        "excess body hair (hirsutism)",
+        "bone weakening",
+        "diabetes",
+        "menstrual cycle alterations in women",
+        "feminization in men",
+        "Cushing's syndrome manifestations"
+      ],
+      "pheochromocytoma": [
+        "high blood pressure (hypertension)",
+        "severe headaches",
+        "heart palpitations",
+        "excessive perspiration",
+        "acidosis",
+        "unexplained fever",
+        "weight loss",
+        "anxiety"
+      ]
+    },
+    "category": "oncological",
+    "description": "Rare cancers of the adrenal gland affecting endocrine tissue. Two main types: adrenocortical carcinoma (arising from adrenal cortex, overproduces cortisol causing Cushing's syndrome) and pheochromocytoma (arising from adrenal medulla, overproduces epinephrine causing cardiovascular symptoms). Most common in young adults. Some cases associated with hereditary diseases. Symptoms directly related to excessive hormone secretion by the tumor.",
+    "treatment": "Surgical removal of tumor (may be laparoscopic). Hormone replacement therapy post-surgery (since surgery removes hormone-producing tissue). Chemotherapy and radiation therapy may follow surgery. For recurrent or metastatic adrenocortical cancer: additional surgery plus mitotane chemotherapy. Prognosis varies: 95% five-year survival for localized pheochromocytoma, drops with metastasis. Adrenocortical carcinoma prognosis poorer (10-35% five-year survival). Alternative supportive treatments: nutritional support, homeopathy, acupuncture, vitamin/mineral supplements, herbal medicine to enhance quality of life and recovery."
+  },
+  "Adrenal virilism": {
+    "symptoms": {
+      "newborns": [
+        "female pseudohermaphrodism (ambiguous genitalia in girls)",
+        "enlarged external genitalia in boys",
+        "abnormally rapid sexual development"
+      ],
+      "children": [
+        "abnormally fast growth",
+        "early cessation of growth (short stature in later childhood)",
+        "well-developed trunk"
+      ],
+      "women": [
+        "facial hair growth (hirsutism)",
+        "deepening of voice",
+        "prominent Adam's apple",
+        "infrequent or absent menstrual periods",
+        "male-pattern baldness",
+        "increased muscle mass"
+      ]
+    },
+    "category": "endocrine",
+    "description": "A disorder caused by excessive production of androgens (male sex hormones) by the adrenal gland, leading to development of masculine characteristics. Can occur before birth (congenital adrenal hyperplasia due to genetic enzyme deficiencies) or later in life due to adrenal tumors (benign adenoma or malignant carcinoma) or ovarian tumors (arrhenoblastoma). Results in sexual abnormalities in newborns and virilization in females.",
+    "treatment": "For adrenal hyperplasia: daily glucocorticoid therapy (prednisone for adults, hydrocortisone for infants) with regular lab monitoring for dose adjustment. For pseudohermaphrodism in girls: surgical correction of external genitalia. For tumors: treatment depends on type and location - may include surgical removal, chemotherapy, and/or radiation therapy. Prognosis: ongoing glucocorticoid treatment controls symptoms but no cure; better prognosis for cancerous tumors caught early before spread. Regular monitoring essential for dose adjustment."
+  },
+  "Adrenoleukodystrophy": {
+    "symptoms": {
+      "childhood form (most severe)": [
+        "behavioral problems",
+        "memory loss",
+        "vision loss",
+        "seizures",
+        "poorly articulated speech",
+        "difficulty swallowing",
+        "deafness",
+        "gait and coordination problems",
+        "fatigue",
+        "increased skin pigmentation",
+        "progressive dementia",
+        "total disability"
+      ],
+      "adult-onset (adrenomyeloneuropathy)": [
+        "progressive stiffness of lower limbs",
+        "weakness or paralysis of legs",
+        "loss of coordination",
+        "ataxia",
+        "hypertonia (excessive muscle tone)",
+        "peripheral neuropathy",
+        "urinary problems",
+        "brain function deterioration"
+      ],
+      "neonatal form": [
+        "mental retardation",
+        "facial abnormalities",
+        "seizures",
+        "retinal degeneration",
+        "poor muscle tone",
+        "enlarged liver",
+        "adrenal dysfunction"
+      ]
+    },
+    "category": "genetic",
+    "description": "A rare X-linked genetic disease (affects 1 in 100,000) characterized by loss of myelin (demyelination) in brain nerves and progressive adrenal gland dysfunction. Caused by genetic defect leading to accumulation of very long chain fatty acids in adrenal glands, brain, plasma, and fibroblasts. Three forms: childhood (classical, most severe, affects boys only, onset age 4-10), adult-onset (milder, ages 21-35), and neonatal (affects both sexes, rapid progression). Carried on X chromosome by female lineage.",
+    "treatment": "No cure. Symptomatic treatment: physical therapy, psychological counseling, special education. Dietary: low-fat diet to reduce very long chain fatty acids. Lorenzo's Oil may reduce fatty acid levels long-term but doesn't affect myelin loss rate. Experimental bone marrow transplantation with limited success. Prognosis: poor for childhood and neonatal forms, death within 1-10 years of onset. Prevention through genetic counseling and fetal monitoring (amniocentesis, chorionic villus sampling)."
+  },
+  "Adult respiratory distress syndrome": {
+    "symptoms": [
+      "rapid shallow breathing",
+      "severe shortness of breath",
+      "gasping for air",
+      "low blood oxygen levels",
+      "crackling or wheezing sounds in chest",
+      "mottled or bluish skin (cyanosis)",
+      "respiratory failure",
+      "fluid accumulation in lungs",
+      "confusion",
+      "organ failure (kidneys, liver) in severe cases"
+    ],
+    "category": "respiratory",
+    "description": "A life-threatening lung condition characterized by rapid onset of respiratory failure due to massive fluid accumulation in the alveoli (air sacs). Results from breakdown of the alveolar-capillary membrane, allowing fluid to leak from blood vessels into lungs. Can develop suddenly in previously healthy individuals. Major causes: aspiration of stomach contents, smoke inhalation, infections (viral/bacterial), sepsis, trauma, shock, pancreatitis, severe burns, drug overdose, and blood clotting disorders. Mortality without treatment up to 90%; with modern treatment about 50% survive.",
+    "treatment": "Three main goals: 1) Treat underlying cause (antibiotics for sepsis, reduce oxygen therapy if toxic). 2) Control fluid leakage (steroids tried but results disappointing). 3) Maintain oxygenation: face mask oxygen or mechanical ventilation with careful pressure adjustment. Intensive care unit management essential. IV fluids to prevent dehydration, nutritional support via IV if needed. Prognosis: survivors usually recover completely with minimal long-term breathing issues, though lung scarring possible with prolonged ventilation. Prevention through prompt treatment of infections and avoiding lung-damaging conditions."
+  },
+  "Agoraphobia": {
+    "symptoms": [
+      "intense anxiety in public places",
+      "fear of situations where escape might be difficult",
+      "fear of being alone",
+      "panic attacks (trembling, sweating, heart palpitations)",
+      "rapid heartbeat and breathing",
+      "tingling in hands and feet",
+      "nausea",
+      "fatigue",
+      "sense of impending doom",
+      "avoidance of anxiety-provoking situations",
+      "may become completely housebound",
+      "impaired ability to work, socialize, or function"
+    ],
+    "category": "psychiatric",
+    "description": "An anxiety disorder characterized by intense fear of being in public places or situations where escape might be difficult or embarrassing, or where help might be unavailable. Literally means 'fear of the marketplace' in Greek. Most common type of phobia, affecting 5-12% of Americans at some point in their lives. Twice as common in women, typically onset between ages 15-35. Often accompanied by panic attacks but can occur without them. Can lead to complete housebound behavior.",
+    "treatment": "Combination of medication and psychotherapy: 1) Medications: antidepressants (amitriptyline/Elavil), SSRIs (paroxetine/Paxil, fluoxetine/Prozac, sertraline/Zoloft), benzodiazepines for acute panic attacks (alprazolam/Xanax, clonazepam/Klonopin). 2) Cognitive behavioral therapy (CBT) with desensitization: gradual exposure to feared situations combined with relaxation techniques. 3) Psychodynamic psychotherapy to address underlying emotional conflicts. Prognosis excellent: 90% show significant improvement with proper treatment. Support groups can be beneficial."
+  },
+  "AIDS": {
+    "symptoms": {
+      "acute retroviral syndrome": [
+        "fever",
+        "fatigue",
+        "muscle aches",
+        "loss of appetite",
+        "digestive disturbances",
+        "weight loss",
+        "skin rashes",
+        "headache",
+        "swollen lymph nodes",
+        "meningitis (in 25-33%)"
+      ],
+      "late-stage (AIDS)": [
+        "very low CD4 count (<200 cells/mm³)",
+        "opportunistic infections",
+        "Pneumocystis carinii pneumonia (PCP)",
+        "candidiasis (thrush) in mouth",
+        "cryptococcal meningitis",
+        "toxoplasmosis",
+        "tuberculosis",
+        "MAC infections",
+        "cytomegalovirus (CMV)",
+        "herpes simplex virus (HSV)",
+        "Kaposi's sarcoma (skin tumors)",
+        "lymphomas",
+        "AIDS dementia complex (memory loss, confusion)",
+        "wasting syndrome (severe weight loss)",
+        "hairy leukoplakia of tongue",
+        "peripheral neuropathy"
+      ]
+    },
+    "category": "infectious",
+    "description": "A life-threatening infectious disease caused by the Human Immunodeficiency Virus (HIV) that destroys CD4+ lymphocytes (helper T cells), leading to severe immunodeficiency. First recognized in 1981. Advanced stage of HIV infection after latency period (may last years). Affects multiple body systems through three mechanisms: immunodeficiency, autoimmunity, and nervous system dysfunction. Transmitted through sexual contact, blood products, needle sharing, and mother-to-child during pregnancy/breastfeeding. Global pandemic with 33 million adults and 1.3 million children infected worldwide (1999 figures). No vaccine available.",
+    "treatment": "Multi-drug antiretroviral therapy (ART) combinations: 1) Nucleoside analogues (AZT/zidovudine, ddI, ddC, d4T, 3TC, abacavir). 2) Protease inhibitors (saquinavir, ritonavir, indinavir, nelfinavir). 3) Non-nucleoside reverse transcriptase inhibitors (nevirapine, delavirdine, efavirenz). Prophylactic treatment for opportunistic infections (trimethoprim-sulfamethoxazole for PCP). Treatment of opportunistic infections and malignancies. Stimulation of blood cell production (epoetin alfa, filgrastim). Prognosis: incurable but manageable; ART significantly reduces mortality and prolongs life. Without treatment, patients develop fatal opportunistic infections. Prevention: safe sex practices, needle exchange programs, blood screening, AZT during pregnancy to prevent mother-to-child transmission."
+  },
+  "Albinism": {
+    "symptoms": [
+      "very light or white skin",
+      "very light or white hair",
+      "light-colored irises (gray, blue, or brown)",
+      "nystagmus (involuntary eye movements)",
+      "photophobia (sensitivity to bright light)",
+      "poor vision (near-sightedness or far-sightedness)",
+      "astigmatism",
+      "strabismus (crossed or lazy eyes)",
+      "reduced depth perception",
+      "increased risk of skin cancer from sun exposure",
+      "bleeding disorders (in Hermansky-Pudlak Syndrome)",
+      "colitis (in HPS)",
+      "lung disease (in HPS)",
+      "kidney problems (in HPS)"
+    ],
+    "category": "genetic",
+    "description": "An inherited disorder present at birth characterized by complete or partial lack of melanin pigment in skin, hair, and eyes. Affects fewer than 5 per 100,000 in US/Europe, up to 20 per 100,000 in parts of Africa. Multiple types exist: oculocutaneous albinism (affects eyes, hair, skin) with 10 subtypes, and ocular albinism (affects eyes only) with 5 subtypes. Caused by genetic defects in melanin production pathways. Inherited as autosomal recessive trait (most types) or X-linked (some ocular types). Carriers (1 in 70 people) have one normal gene and one flawed gene without symptoms.",
+    "treatment": "No cure. Management focuses on: 1) Eye care: prescription glasses (can be tinted for photophobia), treatment of strabismus in infancy (eye patches, surgery, injections). 2) Sun protection: avoid sun exposure 10AM-2PM, use UVA/UVB sunscreen SPF 20+, wear protective clothing. 3) Beta-carotene supplementation may provide some skin color but doesn't protect from UV. 4) Regular skin examinations to detect early skin cancer. 5) For Hermansky-Pudlak Syndrome: monitoring and treatment of bleeding disorders, colitis, lung and kidney disease. Prognosis: normal lifespan in US with proper protection. Genetic counseling essential for prevention. Social support important due to potential social challenges."
+  },
+  "Alcoholism": {
+    "symptoms": {
+      "acute intoxication": [
+        "difficulty walking",
+        "poor balance",
+        "slurred speech",
+        "poor coordination",
+        "impaired peripheral vision",
+        "slowed breathing and heart rate",
+        "vomiting (risk of aspiration pneumonia)",
+        "coma and death (at very high levels)"
+      ],
+      "alcohol dependence criteria (3+ of following)": [
+        "tolerance (need increasing doses)",
+        "withdrawal symptoms when stopping",
+        "drinking more than intended",
+        "inability to stop or control drinking",
+        "large amounts of time spent drinking/recovering",
+        "giving up important activities for drinking",
+        "continued use despite negative consequences"
+      ],
+      "alcohol abuse criteria (1+ of following)": [
+        "failure to fulfill major responsibilities",
+        "physical endangerment (e.g., drunk driving)",
+        "legal problems",
+        "relationship or job difficulties"
+      ],
+      "long-term effects on body systems": {
+        "nervous system": [
+          "alcoholic blackouts (30-40% of young men)",
+          "sleep disturbances",
+          "numbness and tingling in extremities",
+          "Wernicke's syndrome (eye movement disorders, poor balance)",
+          "Korsakoff's syndrome (severe memory impairment, confabulation)"
+        ],
+        "gastrointestinal": [
+          "esophageal varices (life-threatening bleeding)",
+          "gastritis",
+          "diarrhea",
+          "pancreatitis",
+          "malnutrition",
+          "fatty liver",
+          "cirrhosis",
+          "alcoholic hepatitis"
+        ],
+        "blood": [
+          "enlarged red blood cells",
+          "decreased white blood cells (weakened immunity)",
+          "increased cancer risk (10x normal)",
+          "bleeding disorders"
+        ],
+        "cardiovascular": [
+          "hypertension",
+          "enlarged heart",
+          "weakened heart muscle",
+          "arrhythmias",
+          "increased stroke risk"
+        ],
+        "reproductive": [
+          "decreased fertility (reduced testicle/ovary size)",
+          "impaired sperm and egg production",
+          "fetal alcohol syndrome in offspring"
+        ]
+      },
+      "withdrawal symptoms": [
+        "mild: nausea, achiness, diarrhea, insomnia, sweating, anxiety, trembling (3-5 days)",
+        "severe: hallucinations, seizures, intense cravings, confusion, fever, rapid heart rate, high blood pressure, delirium tremens (DTs)"
+      ]
+    },
+    "category": "psychiatric",
+    "description": "A chronic disorder characterized by maladaptive pattern of alcohol use leading to clinically significant impairment or distress. Includes alcohol abuse (recurrent negative consequences) and alcohol dependence (physical addiction). Affects every body system: nervous system (Wernicke-Korsakoff, neuropathy), gastrointestinal (cirrhosis, pancreatitis, varices), cardiovascular (hypertension, cardiomyopathy), blood (anemia, immune dysfunction), and reproductive (infertility, fetal alcohol syndrome). Strong genetic component: first-degree relatives 4x more likely to develop alcoholism, even in adopted children raised in non-alcoholic homes. Affects 18% of adults at some point. Costs society $185 billion annually in US. Major factor in 50% of motor vehicle deaths.",
+    "treatment": "Two-phase approach: 1) Detoxification: medically supervised withdrawal with monitoring for life-threatening complications (DTs). Mild withdrawal: observation only. Severe withdrawal: benzodiazepines (for hallucinations), IV fluids with thiamine (crucial to prevent Wernicke-Korsakoff), electrolyte correction. 2) Rehabilitation: family therapy (address codependence), 12-step programs (Alcoholics Anonymous, 60%+ success rate in stable patients), medications: disulfiram/Antabuse (causes unpleasant reaction with alcohol), naltrexone (reduces relapse effects), acamprosate (prevents relapse). Alternative treatments: massage, meditation, hypnotherapy for stress; nutritional supplements (vitamins A, B complex, C, fatty acids, zinc, magnesium, selenium); herbal: milk thistle (liver protection), lavender, chamomile, valerian for withdrawal; acupuncture (reduces withdrawal symptoms). Prognosis: lifelong recovery process with relapse potential; 60%+ maintain sobriety for at least one year with treatment. Diagnosis tools: CAGE questionnaire (Cut down, Annoyed, Guilty, Eye-opener). Prevention through education of at-risk youth (family history, early use, school problems)."
+  },
+  "Allergic bronchopulmonary aspergillosis": {
+    "symptoms": [
+      "difficulty breathing",
+      "wheezing",
+      "coughing",
+      "low-grade fever",
+      "loss of appetite",
+      "coughing up blood (hemoptysis)",
+      "production of brown mucus plugs",
+      "asthma exacerbation"
+    ],
+    "category": "respiratory",
+    "description": "A hypersensitivity lung disease caused by allergic reaction to Aspergillus fumigatus fungus. Occurs primarily in adult asthmatics aged 20-40 (affects both sexes equally). Increasing in frequency in US. Caused by inhaling Aspergillus spores found worldwide in wet/decaying vegetation, riverbanks, marshes, bogs, forests, wet paint, construction materials, and air conditioning systems. Can be nosocomial (hospital-acquired). May complicate cystic fibrosis. Characterized by eosinophilia (increased white blood cells) in blood and sputum.",
+    "treatment": "Oral corticosteroids (prednisone) and bronchodilators. Antifungal drugs NOT used (condition is allergic, not infectious). Regular monitoring with chest x-rays and spirometry (lung function tests). Prevention: avoid exposure to sources of Aspergillus (haystacks, compost, bogs, marshes, construction sites, wet paint); clean air conditioners regularly; consider air filtration systems. Prognosis: most respond well to steroids; chronic course possible with gradual improvement; long-term fall in IgE level indicates good prognosis; complications may include severe airway obstruction. Diagnosis based on 7 criteria: asthma history, lung fluid on x-ray, bronchiectasis, skin reaction to Aspergillus antigen, eosinophilia, Aspergillus precipitins in blood, high IgE levels."
+  },
+  "Allergic purpura": {
+    "symptoms": [
+      "itchy skin rash (red, flat or raised, freckle-like or bruise-like)",
+      "rash turns purple then rust-colored over 24 hours, fades over weeks",
+      "rash on buttocks, abdomen, and lower extremities",
+      "joint pain and swelling (especially knees and ankles)",
+      "abdominal pain",
+      "blood in stool",
+      "blood in urine (hematuria)",
+      "low urine output",
+      "fever",
+      "headache",
+      "loss of appetite",
+      "scrotal pain and swelling",
+      "hypertension",
+      "kidney failure (in 5% of patients, 15% of those with urinary abnormalities)"
+    ],
+    "category": "immunological",
+    "description": "A small-vessel vasculitis caused by immune complexes (antigen-antibody) lodging in capillaries, causing them to rupture and bleed into surrounding tissues. Affects approximately 35,000 people annually in US, most commonly children aged 2-7 years (more common in boys, peaks late fall to winter). Often preceded (75% of cases) by upper respiratory or gastrointestinal infection weeks before onset. Triggers include bacterial/viral infections, antibiotics (penicillin, ampicillin, erythromycin, quinine), and vaccines (typhoid, measles, cholera, yellow fever). Affects skin, joints, gastrointestinal tract, and kidneys. Also known as Henoch-Schönlein purpura.",
+    "treatment": "Most cases resolve spontaneously without treatment, but hospitalization recommended due to risk of complications. Non-aspirin pain relievers for joint pain. Corticosteroids (prednisone) may be used (controversial). Kidney involvement requires monitoring and correction of fluids/electrolytes. Severe kidney cases may need biopsy and long-term monitoring (proteinuria may persist months). Hypertension or kidney failure may develop months-years after acute phase, requiring dialysis or transplantation. Plasmapheresis (antibody removal) tried with mixed results. Prognosis: good in most cases, half experience at least one recurrence. Best prognosis in cases without kidney involvement. Complications: myocardial infarction, pancreatitis, intestinal obstruction, bowel perforation."
+  },
+  "Allergic rhinitis": {
+    "symptoms": [
+      "sneezing",
+      "runny nose (rhinorrhea)",
+      "nasal congestion",
+      "itching nose, eyes, and throat",
+      "watery eyes",
+      "red, irritated eyes",
+      "sinus swelling",
+      "ear congestion and popping",
+      "post-nasal drip",
+      "throat irritation",
+      "fatigue",
+      "headache"
+    ],
+    "category": "immunological",
+    "description": "The most common allergic condition, affecting 10-20% of Americans and accounting for 2.5% of all doctor visits. Two types: seasonal (hay fever) occurs spring-fall from airborne plant pollens (grass, trees, weeds like ragweed, sagebrush, plantain, tumbleweed); perennial occurs year-round from indoor allergens (house dust, house mite body parts, animal dander, mold spores, cigarette smoke, perfumes, cosmetics, cleansers, industrial chemicals). Caused by IgE-mediated mast cell degranulation releasing histamine, causing vasodilation and fluid leakage. Can develop at any age; allergic sensitivity may run in families. Symptoms may improve or worsen over time.",
+    "treatment": "Avoidance of allergens is best but often impossible. Medications: 1) Antihistamines: older (diphenhydramine/Benadryl, chlorpheniramine, brompheniramine, clemastine) cause drowsiness; newer non-drowsy prescription (loratadine/Claritin, fexofenadine/Allegra, azelastine/Astelin). Hismanal (astemizole) withdrawn due to arrhythmia risk with certain drugs. 2) Decongestants: oral or nasal sprays (risk of rebound congestion if used >3 days). 3) Topical corticosteroids: nasal sprays, best started before allergy season. 4) Mast cell stabilizers: cromolyn sodium (preventive). Immunotherapy (allergy shots): desensitization over weeks-months with boosters; full benefits may take years; 20% non-responsive; small risk of anaphylaxis. Alternative: vitamin C, herbal remedies (eyebright, nettle), bee pollen, Chinese herbs, homeopathy. Prevention: avoid pollen (stay indoors morning, keep car windows up, use face mask, wash clothes/hair after outdoors), clean air conditioner filters, electrostatic filters. Prognosis: most achieve adequate relief; allergies may improve, worsen, or expand to new allergens with time."
+  },
+  "Allergies": {
+    "symptoms": {
+      "allergic rhinitis (hay fever)": [
+        "runny nose",
+        "sneezing",
+        "itchy, watery eyes",
+        "nasal congestion",
+        "post-nasal drip",
+        "throat irritation"
+      ],
+      "asthma": [
+        "wheezing",
+        "coughing",
+        "shortness of breath",
+        "chest tightness"
+      ],
+      "allergic conjunctivitis": [
+        "redness",
+        "irritation",
+        "increased tearing",
+        "itchy eyes"
+      ],
+      "food allergies": [
+        "swelling and tingling of lips, tongue, palate, throat",
+        "nausea",
+        "cramping",
+        "diarrhea",
+        "gas"
+      ],
+      "contact dermatitis": [
+        "reddened skin",
+        "itching",
+        "weepy blisters",
+        "slow-healing eczema",
+        "patterned rash (e.g., glove-shaped on hands)"
+      ],
+      "systemic reactions": [
+        "hives (urticaria) - raised, red, itchy patches",
+        "angioedema - deep swelling of skin, mucous membranes, organs",
+        "anaphylaxis - airway constriction, blood pressure drop, widespread swelling, heart rhythm abnormalities, loss of consciousness, dizziness, weakness, seizures, coughing, flushing, cramping (within 5 min to 1 hour after exposure)"
+      ]
+    },
+    "category": "immunological",
+    "description": "Abnormal immune reactions to harmless substances (allergens). Affects over 60 million Americans (1 in 5). Leading cause of school absence and workplace lost productivity. Two main types of reactions: immediate hypersensitivity (minutes after exposure, mast cell-mediated, IgE) and delayed hypersensitivity (hours-days after exposure, T cell-mediated). Allergens enter via airways (pollen, dust, dander, mold, cockroach, smoke), skin (poison ivy, nickel, latex), gastrointestinal tract (nuts, fish, eggs, wheat, milk, food additives), or injection (insect stings, drugs). Genetic predisposition: 10-20% risk with no parent allergies, 30-50% with one parent, 40-75% with both parents. Allergies may improve, worsen, or change over time. Atopic dermatitis in infancy often resolves.",
+    "treatment": "Avoidance of allergens is first line. Pharmacologic: 1) Antihistamines: older (diphenhydramine/Benadryl, chlorpheniramine, brompheniramine, clemastine) cause drowsiness, dry mouth, tachycardia; newer (loratadine/Claritin, fexofenadine/Allegra) non-drowsy. Hismanal (astemizole) withdrawn due to arrhythmia risk with erythromycin, ketoconazole, itraconazole, quinine. 2) Decongestants: oral or topical (risk of rebound congestion >3 days). 3) Topical corticosteroids: reduce inflammation, best started before allergy season. 4) Bronchodilators/MDIs: albuterol, salmeterol, theophylline (side effects: GI disturbances, insomnia, headache, seizures). 5) Anticholinergics: ipratropium for acute asthma. 6) Mast cell stabilizers: cromolyn sodium (preventive). 7) Leukotriene modifiers: zafirlukast, montelukast, zileuton (monitor liver enzymes with zileuton). 8) Immunotherapy (allergy shots): desensitization over weeks-months, 20% non-responsive, risk of anaphylaxis. Emergency anaphylaxis: epinephrine (Epi-pen), airway management, recumbent position, tourniquet for stings/injections. Alternative: vitamin C, bioflavonoids (hesperidin, quercetin), homeopathic (Ferrum phosphoricum, Kali muriaticum), N-acetylcysteine, echinacea, astragalus, ephedra (ma huang), khellin, cramp bark; for contact dermatitis: jewelweed, chickweed poultice, calendula cream, homeopathic Rhus tox, Apis, Anacardium. Prevention: allergen identification and avoidance (dust mite covers, wash bedding hot water, remove stuffed toys, reduce indoor humidity, exhaust fans, restrict pets). Prognosis: most can lead normal lives; anaphylaxis and severe asthma life-threatening but manageable with prompt treatment."
+  },
+  "Alopecia": {
+    "symptoms": [
+      "hair loss (patchy, thinning, or complete baldness)",
+      "bald spots on scalp",
+      "receding hairline (male pattern)",
+      "thinning at crown (male pattern)",
+      "diffuse thinning (female pattern)",
+      "complete baldness (alopecia totalis)",
+      "hair loss may be confined to certain areas",
+      "scalp may appear healthy or diseased",
+      "associated with nail changes in some autoimmune forms"
+    ],
+    "category": "dermatological",
+    "description": "Medical term for hair loss (baldness). Can be caused by multiple factors: male pattern baldness (androgenic alopecia - normal in adult males, genetic, androgen-mediated), alopecia areata (autoimmune, unknown cause, patchy to complete), fungal infections (tinea capitis, patchy, may fluoresce under UV), trichotillomania (psychological disorder, self-pulling), chemotherapy (drug toxicity, reversible), thyroid disorders (hyperthyroidism causes thin fine hair, hypothyroidism thickens skin/hair), autoimmune diseases (lupus erythematosus). Diagnosis by dermatologist visual inspection, skin biopsy for obscure cases, systemic workup for underlying diseases.",
+    "treatment": "Depends on cause: 1) Androgenic alopecia/alopecia areata: minoxidil (Rogaine) topical solution (OTC 1996, 5% extra-strength for men), continuous use required for benefit (new hair stops when discontinued), satisfactory in ~25% of androgenic alopecia and up to 50% of alopecia areata; finasteride (Proscar/Propecia) oral pill (first approved oral treatment). 2) Treat underlying cause: complete chemotherapy course (hair regrows), antifungal for scalp fungus, treat thyroid disorder, control autoimmune disease. 3) Hair replacement: weaving, surgical hair transplantation (micrografts of 1-2 hairs per follicle - fewer complications, best results), scalp reduction (removing bald skin, closing with hair-covered scalp), flaps (folding hair-bearing skin over bald area). Prognosis: varies with cause; easier to lose hair than regrow; regrown hair often thinner and less attractive. Note: links provided (rloss.com, library.tmc.edu) are not accessible (domain for sale, 404 error)."
+  },
+  "Alport syndrome": {
+    "symptoms": [
+      "blood in urine (hematuria) - hallmark symptom",
+      "protein in urine (proteinuria)",
+      "sensorineural hearing loss",
+      "eye problems: nystagmus (involuntary eye movements)",
+      "cataracts",
+      "cornea problems",
+      "skin problems",
+      "platelet disorders",
+      "abnormal white blood cells",
+      "smooth muscle tumors",
+      "chronic kidney failure",
+      "uremia (excess urea and waste in blood)",
+      "nephrotic syndrome (protein in urine, low albumin, swelling)",
+      "high blood pressure",
+      "pulmonary edema"
+    ],
+    "category": "genetic",
+    "description": "A hereditary kidney disease caused by defects in genes on the X chromosome (usually inherited from carrier mother, 20% spontaneous mutation). Affects 1 in 5,000 Americans, primarily men more severely. Varieties: some childhood onset, others in 20s-30s. Characterized by progressive kidney disease leading to chronic kidney failure, hematuria, sensorineural hearing loss, and eye abnormalities. Not all patients have hearing loss (those with normal hearing have milder cases). Women carriers may have mild symptoms (blood in urine during stress/pregnancy).",
+    "treatment": "No cure. Treatment aims to manage kidney failure complications: 1) Control nephritis: fluid restriction, manage hypertension, manage pulmonary edema, control high potassium. 2) For nephrotic syndrome: reduce fluid intake, salt-free diet, diuretics, albumin transfusions. 3) Chronic kidney failure: dialysis or kidney transplantation. 4) Hearing loss: may require hearing aids. 5) Eye problems: manage cataracts, corneal issues. Prognosis: Women can lead normal life with possible slight hearing loss. Men more severely affected: kidney disease in 20s-30s, often requiring dialysis/transplant, significant hearing loss, often die of complications by middle age. Prevention: genetic counseling, DNA testing for carriers, prenatal diagnosis. Diagnosis: medical/family history, kidney biopsy (shows characteristic changes), urinalysis (blood/protein), blood tests (low platelets), genetic tests available (DNA, linkage)."
+  },
+  "Altitude sickness": {
+    "symptoms": {
+      "acute mountain sickness (AMS) - mild": [
+        "dizziness",
+        "headache",
+        "shortness of breath",
+        "nausea",
+        "vomiting",
+        "loss of appetite",
+        "insomnia",
+        "appears hours to days after ascent, peaks day 2-3, resolves 3-5 days at same altitude"
+      ],
+      "high-altitude pulmonary edema (HAPE) - severe, life-threatening": [
+        "severe shortness of breath",
+        "rapid heart rate",
+        "cough with large amount of sputum (may be bloody)",
+        "rapid breathing",
+        "fluid in lungs (pulmonary edema)",
+        "progression to coma and death within hours if untreated"
+      ],
+      "high-altitude cerebral edema (HACE) - rarest, most severe": [
+        "altered level of consciousness",
+        "speech abnormalities",
+        "severe headache",
+        "loss of coordination",
+        "hallucinations",
+        "seizures",
+        "cerebral edema (brain swelling)"
+      ]
+    },
+    "category": "environmental",
+    "description": "A spectrum of disorders caused by decreased oxygen at high altitudes due to lower partial pressure. Affects 20% of people ascending above 9,000 ft in one day. Severity varies with altitude: medium (5,000-8,000 ft), high (>8,000 ft), extreme (>19,000 ft). Children under 6 and premenstrual women more vulnerable. Preexisting conditions (even minor respiratory infection) increase risk at moderate altitudes. Three clinical syndromes forming a continuum of severity: AMS (mildest), HAPE (life-threatening pulmonary edema), HACE (most severe cerebral edema). Caused by hypoxia (low oxygen in air) and hypoxemia (low oxygen in blood). Body responds with hyperventilation (acclimatization over days).",
+    "treatment": "Mild AMS: aspirin/ibuprofen for headache, avoid further ascent, oxygen if needed. Avoid narcotics (blunt respiratory drive). HAPE/HACE: immediate descent (even 1,000-2,000 ft improves symptoms dramatically). If descent impossible, oxygen therapy and dexamethasone (steroid) to reduce cerebral edema. Prevention: gradual ascent (2 days from sea level to 8,000 ft, then 1 day per additional 2,000 ft, rest every 2-3 days). Acetazolamide (diuretic) may be taken before ascent. Stay hydrated (ample water to produce light-colored urine). Avoid alcohol, large salt intake. Eat frequent small high-carbohydrate snacks (fruits, jams, starchy foods). Prognosis: AMS good with appropriate measures; HAPE/HACE depends on speed/distance of descent and medical intervention; descent often improves symptoms but recovery times vary."
+  },
+  "Alzheimer's disease": {
+    "symptoms": [
+      "memory loss that affects job skills",
+      "difficulty performing familiar tasks",
+      "problems with language",
+      "disorientation of time and place",
+      "poor or decreased judgment",
+      "problems with abstract thinking",
+      "misplacing things",
+      "changes in mood or behavior",
+      "changes in personality",
+      "loss of initiative",
+      "trouble sleeping",
+      "confusion or agitation in the evening (Sundowner's Syndrome)",
+      "repetition of same ideas, movements, words, or thoughts (perseveration)",
+      "severe problems with eating, communicating, and controlling bladder and bowel functions (in final stages)"
+    ],
+    "category": "neurologic",
+    "description": "Alzheimer's disease (AD) is the most common form of dementia, a neurologic disease characterized by loss of mental ability severe enough to interfere with normal activities of daily living, lasting at least six months, and not present from birth. AD usually occurs in old age, and is marked by a decline in cognitive functions such as remembering, reasoning, and planning. The disease is progressive, with gradual decline in mental functions, often beginning with slight memory loss, followed by losses in the ability to maintain employment, to plan and execute familiar tasks, and to reason and exercise judgment. Communication ability, mood, and personality may also be affected.",
+    "treatment": "Alzheimer's disease is presently incurable, so the mainstay of treatment is good nursing care, providing both physical and emotional support. Modifications of the home to increase safety and security are often necessary. Drug treatments include tacrine (Cognex), donepezil hydrochloride (Aricept), and rivastigmine (Exelon) which may temporarily improve cognitive functions but do not stop or reverse disease progression. Behavioral symptoms may be treated with antidepressants, anti-psychotics, and sedatives. Alternative treatments being studied include acetylcarnitine, ginkgo extract, and various supplements. Good nursing care includes assisted feeding, maintaining hygiene, managing incontinence, and ensuring safety. Support for caregivers is essential through support groups and respite care."
+  },
+  "Amblyopia": {
+    "symptoms": [
+      "decreased vision in one or both eyes that cannot be corrected with lenses",
+      "difference of two lines or more on eye-chart test between the two eyes",
+      "best corrected vision of 20/30 or worse in the affected eye",
+      "children may hold heads at an angle while trying to favor the eye with normal vision",
+      "trouble seeing or reaching for things when approached from the side of the amblyopic eye",
+      "if an infant's good eye is covered, the child may cry",
+      "may have no apparent signs in children with outwardly normal eyes"
+    ],
+    "category": "ophthalmologic",
+    "description": "Amblyopia, commonly called 'lazy eye,' is an uncorrectable decrease in vision in one or both eyes with no apparent structural abnormality seen to explain it. It is a diagnosis of exclusion, meaning that when a decrease in vision is detected, other causes must be ruled out. Amblyopia is the most common cause of impaired vision in children, affecting nearly three out of every 100 people or 2-4% of the population. It occurs when the brain suppresses the blurrier image from one eye to avoid double vision or confusion, leading to poor visual development in that eye during the first few years of life.",
+    "treatment": "The primary treatment for amblyopia is occlusion therapy (patching the good eye to force the amblyopic eye to work). It is important to alternate patching between eyes to prevent the good eye from becoming amblyopic. Vision therapy or eye exercises may be prescribed to force the amblyopic eye to focus. Treatment also involves correcting the underlying cause: glasses for refractive errors, surgery or vision training for strabismus, or better nutrition for toxic amblyopia. Occasionally, eye drops or lenses are used to blur vision in the good eye. Treatment success depends on early diagnosis, severity, type of amblyopia, and patient compliance. The best outcomes result from early diagnosis and treatment, preferably before age eight or nine, though treatment may be successful in older children and even adults."
+  },
+  "Amebiasis": {
+    "symptoms": [
+      "diarrhea (may be recurrent episodes lasting 1-4 weeks)",
+      "fever (up to 104-105°F / 40-40.6°C)",
+      "abdominal cramps",
+      "bloody diarrhea (in severe cases)",
+      "vomiting",
+      "chills",
+      "fatigue",
+      "weight loss",
+      "pain in chest or abdomen (in liver abscess cases)",
+      "nausea",
+      "tenderness on right side above the liver",
+      "may be asymptomatic (no noticeable symptoms) in most cases"
+    ],
+    "category": "infectious",
+    "description": "Amebiasis, also known as amebic dysentery, is an infectious disease caused by a parasitic one-celled microorganism (protozoan) called Entamoeba histolytica. It is one of the most common parasitic diseases in humans, with an estimated 500 million new cases each year worldwide. The disease occurs most frequently in tropical and subtropical areas with crowded living conditions and inadequate sanitation. Humans are the only known host, and the disease is primarily spread through food and water contaminated by human feces, as well as through person-to-person contact. The parasite exists in two forms: the infective cyst form which can survive outside the body, and the disease-producing trophozoite form which invades intestinal tissue.",
+    "treatment": "Treatment depends on the severity and location of infection. Asymptomatic or mild cases may require no treatment, but generally amebiasis is treated with amebicides (medications that kill amebas). Drugs are divided into two categories: luminal amebicides (diloxanide furoate, iodoquinol, metronidazole, paromomycin) that act on organisms within the bowel cavity, and tissue amebicides (emetine, dehydroemetine, metronidazole, chloroquine) for infections in the liver and other tissues. Most patients receive a combination of both types over 7-10 days. Severe cases of amebic dysentery require replacement of lost fluid and blood. Patients with amebic liver abscess require hospitalization and bed rest. Follow-up care includes periodic stool examinations 2-4 weeks after treatment to check effectiveness. Patients taking metronidazole must avoid alcohol due to adverse reactions."
+  },
+  "Amenorrhea": {
+    "symptoms": [
+      "absence of menstrual periods",
+      "failure to start having a period by age 16 (primary amenorrhea)",
+      "missing three or more periods in a row in a woman who has menstruated normally in the past (secondary amenorrhea)",
+      "may be associated with underlying symptoms of hormonal imbalance",
+      "in polycystic ovary syndrome: acne and coarse body hair (male characteristics)"
+    ],
+    "category": "gynecologic",
+    "description": "Amenorrhea is the absence of menstrual periods. It is a symptom, not a disease. Primary amenorrhea is the failure to start having a period by the age of 16, affecting approximately 2.5% of women in the United States. Secondary amenorrhea is more common and refers to either the temporary or permanent ending of periods in a woman who has menstruated normally in the past, specifically missing three or more periods in a row. Causes include hormonal imbalances, pregnancy, stress, excessive exercise, eating disorders, medications, polycystic ovary syndrome, pituitary tumors, and congenital conditions. The average age of menstruation onset is 12, though the range varies.",
+    "treatment": "Treatment depends on the underlying cause. Primary amenorrhea often requires no treatment, but identifying the cause is important. For hormonal imbalances, progesterone may be prescribed for one to two weeks monthly or bimonthly. Polycystic ovary syndrome is often treated with birth control pills. Pituitary tumors may be treated with bromocriptine to reduce prolactin secretion. Lifestyle modifications include weight loss for obese women, reducing excessive exercise, and maintaining proper nutrition for athletes. In rare cases, surgery may be needed for ovarian or uterine cysts. If amenorrhea is caused by stress or illness, periods typically resume when the stress passes or the illness is treated. Amenorrhea following birth control pill discontinuation usually resolves within six to eight weeks, though it may take up to a year."
+  },
+  "Amnesia": {
+    "symptoms": [
+      "loss of memory",
+      "inability to remember new information (anterograde amnesia)",
+      "inability to recall events prior to trauma while able to recall events after trauma (retrograde amnesia)",
+      "sudden confusion and forgetfulness (transient global amnesia)",
+      "disorientation in severe attacks",
+      "may retain sense of self and lucidity",
+      "may be aware of having a memory disorder"
+    ],
+    "category": "neurologic",
+    "description": "Amnesia refers to the loss of memory. Memory loss may result from two-sided (bilateral) damage to parts of the brain vital for memory storage, processing, or recall (the limbic system, including the hippocampus in the medial temporal lobe). Amnesia can be a symptom of several neurodegenerative diseases; however, people whose primary symptom is memory loss typically remain lucid and retain their sense of self. There are three general types: anterograde amnesia (inability to remember new information following brain trauma), retrograde amnesia (inability to recall events prior to trauma), and transient global amnesia (sudden confusion and forgetfulness with no consistently identifiable cause, possibly triggered by migraines or transient ischemic attacks).",
+    "treatment": "Treatment depends on the root cause of amnesia and is handled on an individual basis. Regardless of cause, cognitive rehabilitation may be helpful in learning strategies to cope with memory impairment. Underlying causes such as infections, nutritional deficiencies, or alcohol abuse must be addressed. For transient global amnesia, no specific treatment is usually required as recovery is generally excellent. Therapy can help amnesiacs learn to rely on other memory systems to compensate for what is lost."
+  },
+  "Amyloidosis": {
+    "symptoms": [
+      "shortness of breath with slightest exertion (due to heart involvement)",
+      "erratic heart rhythm",
+      "enlarged heart",
+      "heart murmurs",
+      "swelling in feet, ankles, and calves (due to kidney damage)",
+      "weight loss (20-25 pounds)",
+      "distaste for protein-rich foods like meat and eggs",
+      "numbness or tingling in wrists (carpal tunnel syndrome)",
+      "burning or numbness in toes and soles",
+      "leg weakness",
+      "alternating diarrhea and constipation",
+      "dizziness or fainting upon standing suddenly",
+      "enlarged liver and spleen",
+      "inflamed, enlarged, and stiff tongue",
+      "abdominal pain",
+      "waxy-looking raised bumps (papules) on face, neck, groin, armpits, anal area, tongue, or ear canals",
+      "swelling and hemorrhage beneath the skin (purpura)",
+      "hair loss",
+      "dry mouth",
+      "airway obstruction"
+    ],
+    "category": "metabolic",
+    "description": "Amyloidosis is a progressive, incurable, metabolic disease characterized by abnormal deposits of protein (amyloid) in one or more organs or body systems. Amyloid proteins are manufactured by malfunctioning bone marrow. It is a rare disease, occurring in about eight of every 1,000,000 people, affecting males and females equally, and usually developing after age 40. At least 15 types have been identified. Major forms include primary systemic (most common in the US, with about 2,000 new cases annually), secondary (resulting from chronic infection or inflammatory disease), and familial/hereditary (autosomal dominant inheritance). The heart, kidneys, gastrointestinal system, and nervous system are affected most often. Other common sites include the brain, joints, liver, spleen, pancreas, respiratory system, and skin.",
+    "treatment": "The goal is to slow or stop amyloid protein production, eliminate existing deposits, alleviate underlying disorders, and relieve symptoms. Treatment options include: anti-inflammatory drugs (colchicine, prednisone); bone-marrow and stem-cell transplants to enable higher doses of chemotherapy drugs (melphalan); surgery to relieve nerve pressure or remove localized deposits; dialysis or kidney transplantation for kidney failure; heart transplants (rarely performed). Supportive measures may include diuretics or low-salt diet for heart or kidney involvement. For familial Mediterranean fever, colchicine has successfully prevented amyloidosis. Genetic counseling may be helpful for hereditary cases. Most cases are diagnosed at an advanced stage, and death usually occurs within a few years, typically from heart disease or kidney failure. When associated with multiple myeloma, most patients die within one to two years."
+  },
+  "Amyotrophic lateral sclerosis": {
+    "symptoms": [
+      "weakness in arms or legs (usually more pronounced on one side at first)",
+      "increased frequency of stumbling on uneven pavement",
+      "difficulty climbing stairs",
+      "difficulty grasping and holding objects",
+      "loss of dexterity in fingers",
+      "hoarseness or tiredness after speaking at length",
+      "slurred speech",
+      "muscle wasting (loss of muscle bulk)",
+      "persistent muscle twitching (fasciculations)",
+      "loss of ability to walk",
+      "loss of ability to use arms and hands",
+      "loss of ability to speak clearly or at all",
+      "difficulty swallowing",
+      "difficulty holding head up",
+      "weakness of respiratory muscles causing breathing and coughing difficulties",
+      "spasms and increased muscle tone",
+      "abnormal reflexes"
+    ],
+    "category": "neurologic",
+    "description": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease that breaks down tissues in the nervous system, affecting the nerves responsible for movement. It is also known as motor neuron disease and Lou Gehrig's disease. The disease causes death of motor neurons (nerve cells reaching from the brain to the spinal cord and from the spinal cord to peripheral nerves), leading to progressive loss of the ability to move virtually any voluntary muscle in the body. ALS does not affect sensation, thought processes, heart muscle, or smooth muscle of internal organs. Most people retain eye muscle function. The disease affects approximately 30,000 people in the United States with about 5,000 new cases annually, usually beginning between ages 40-70. Men are slightly more likely to develop ALS than women. Two major forms exist: familial (10% of cases, caused by inherited faulty genes) and sporadic (no known cause). ALS progresses rapidly and is fatal within three years for 50% of affected people, and within five years for 80%.",
+    "treatment": "There is no cure for ALS and no treatment that can significantly alter its course. Riluzole (Rilutek) is the only approved drug in the United States, providing an average three-month increase in life expectancy and significant slowing of muscle strength loss when taken regularly early in the disease. Management focuses on maintaining quality of life through: physical therapy (exercise and stretching programs to maintain strength and range of motion, prevent contractures); occupational therapy (adaptive devices and home modifications); speech-language pathology (training to minimize speech and swallowing difficulties, communication aids); nutritional support (soft foods, eventually gastrostomy tube); mechanical ventilation for breathing difficulties; and full-time nursing care in later stages. Medications are available to reduce cramping. Support groups provide psychological aid to affected persons and caregivers. Experimental trials of nerve growth factor have not demonstrated benefit."
+  },
+  "Anaerobic infections": {
+    "symptoms": [
+      "abscess formation",
+      "foul-smelling pus",
+      "tissue destruction",
+      "fever (up to 105°F / 40.6°C in bloodstream infections)",
+      "swollen, tender bleeding gums (tooth and gum infections)",
+      "bad breath (tooth and gum infections)",
+      "pain (tooth and gum infections)",
+      "extremely sore throat (throat infections)",
+      "bad taste in mouth (throat infections)",
+      "sense of choking (throat infections)",
+      "chest pain (lung infections)",
+      "coughing (lung infections)",
+      "difficulty breathing (lung infections)",
+      "foul-smelling sputum (lung infections)",
+      "weight loss (lung infections)",
+      "abdominal pain (intraabdominal infections)",
+      "foul-smelling drainage from wound (post-surgical infections)",
+      "foul-smelling pus or blood draining from uterus (pelvic infections)",
+      "pelvic pain (pelvic infections)",
+      "chills (pelvic and bloodstream infections)",
+      "red, painful, swollen wounds (skin and soft tissue infections)",
+      "open sores (ulcers) draining foul-smelling pus (skin infections)",
+      "general ill feeling (bloodstream infections)"
+    ],
+    "category": "infectious",
+    "description": "Anaerobic infections are infections caused by bacteria (called anaerobes) which cannot grow in the presence of oxygen. These bacteria grow in places that completely or almost completely lack oxygen and are normally found in the mouth, gastrointestinal tract, vagina, and on the skin. Anaerobic bacteria can cause infection when a normal barrier (such as skin, gums, or intestinal wall) is damaged due to surgery, injury, or disease. Body sites with tissue destruction or poor blood supply are low in oxygen and favor anaerobic bacterial growth. Commonly known diseases caused by anaerobic bacteria include gas gangrene, tetanus, and botulism. Nearly all dental infections are caused by anaerobic bacteria. Infections can occur practically anywhere in the body: mouth/head/neck, lungs, intraabdominal region, female genital tract, skin and soft tissue, central nervous system, and bloodstream. People who have experienced shock, injury, surgery, and those with blood vessel disease or tumors are at increased risk. Most anaerobic infections are 'mixed infections' with multiple bacterial species. The most common infecting anaerobes are Bacteroides fragilis, Peptostreptococcus, and Clostridium species.",
+    "treatment": "Treatment requires immediate antibiotic therapy and surgical removal or drainage of abscesses. Nearly all anaerobes are killed by chloramphenicol (Chloromycetin), metronidazole (Flagyl or Protostat), and imipenem (Primaxin). Other antibiotics that may be used include clindamycin (Cleocin) or cefoxitin (Mefoxin). Laboratory testing may identify the specific bacteria and determine the most effective antibiotic. Surgical drainage may involve aspiration (using needle and syringe to remove pus from skin abscess) with local anesthesia. Internal abscesses can be drained using ultrasound guidance. Serious infections may require hospitalization. With appropriate surgery and antibiotic treatment, complete recovery should be achieved. Untreated or uncontrolled infections can cause severe tissue and bone destruction requiring plastic surgery for repair. Serious infections can be life threatening. Good hygiene and general health may help prevent infections."
+  },
+  "Anal atresia": {
+    "symptoms": [
+      "anus absent or in wrong place at birth",
+      "abdominal swelling after feeding",
+      "vomiting of fecal material (at end of first or second day)",
+      "signs of intestinal obstruction",
+      "in boys with high anal atresia: channel (fistula) connecting large intestine to urethra or bladder",
+      "in girls with high anal atresia: channel connecting large intestine to vagina",
+      "in low anal atresia: channel opening in front of anal sphincter or below scrotum in boys"
+    ],
+    "category": "congenital",
+    "description": "Anal atresia is a birth defect where the anus is either not present or is in the wrong place. There are two main types: high anal atresia and low anal atresia. In high anal atresia, there may be a channel (fistula) connecting the large intestine to the urethra or bladder in boys, or to the vagina in girls. Sixty percent of children with high anal atresia have other defects including problems with the esophagus, urinary tract, and bones. In low anal atresia, the channel may open in front of the anal sphincter or, in boys, below the scrotum. Occasionally, the intestine ends just under the skin. Overall abnormalities of the anus and rectum occur in about one in every 5,000 births and are slightly more common among boys. A mother who has one child with this condition has a 1% chance of having another child with it. The cause is unknown, but genetics seem to play a minor role.",
+    "treatment": "Surgery is the only treatment. For high anal atresia: immediately after diagnosis, a temporary colostomy is created (surgical opening in the abdomen for waste excretion). Several months later, the intestine is moved into the anal sphincter muscle and an opening is made in the skin. The colostomy is closed several weeks later. For low anal atresia: immediately after diagnosis, an opening is made in the skin where the anus should be. If the channel is in the wrong place, the intestine is moved into the correct position during the child's first year. After surgery, the pediatric surgeon dilates the rectum and teaches parents to perform daily dilation at home to prevent scar tissue from contracting. With high anal atresia, many children have problems controlling bowel function and most become constipated. With low anal atresia, children generally have good bowel control but may still become constipated."
+  },
+  "Anal cancer": {
+    "symptoms": [
+      "pain in anal area",
+      "itching in anal area",
+      "bleeding from anus",
+      "straining during bowel movement",
+      "change in bowel habits",
+      "change in diameter of stool",
+      "discharge from anus",
+      "swollen lymph nodes in anal or groin area"
+    ],
+    "category": "oncologic",
+    "description": "Anal cancer is an uncommon form of cancer affecting the anus, which is the inch-and-a-half-long end portion of the large intestine that opens to allow solid wastes to exit the body. Approximately 3,500 Americans are diagnosed with anal cancer in 2001, and an estimated 500 individuals die of the disease annually. Anal cancers make up only 1% to 2% of cancers affecting the digestive system. The disease affects women somewhat more often than men, although cases among men, particularly homosexual men, seem to be increasing. Types include: squamous cell carcinomas (about 50% of cases, arising from cells lining the anal margin and anal canal); cloacogenic carcinomas (one-fourth to one-third of cases, developing in the transitional zone between anal canal and rectum); adenocarcinomas (about 15%, affecting glands in the anal area); and skin cancers (basal cell carcinomas or malignant melanomas). Most individuals with anal cancer are over age 50. Risk factors include smoking, human papillomavirus (HPV) infection, long-term anal problems (fistulas), anal sex practice, and weakened immune systems (HIV, transplant patients taking immunosuppressants).",
+    "treatment": "Treatment uses three methods alone or in combination: surgery, radiation therapy, and chemotherapy. Surgery options include local resection (removing tumor and surrounding tissue if cancer hasn't spread) and abdominoperineal resection (removing anus and lower rectum with colostomy creation, now fairly uncommon as radiation and chemotherapy are equally effective). Radiation therapy uses high-energy rays delivered externally or internally via implanted radioactive pellets (brachytherapy). Chemotherapy drugs include 5-fluorouracil (5-FU) with mitomycin or 5-FU with cisplatin. Chemotherapy side effects include nausea, vomiting, hair loss, appetite loss, diarrhea, mouth sores, fatigue, shortness of breath, and weakened immunity. Radiation side effects include tiredness, skin damage resembling sunburn, and damage to anal tissues. Acupuncture may help manage chemotherapy-related nausea and vomiting and control post-surgical pain. Anal cancer is often curable; chance of recovery depends on cancer stage (0-IV) and patient's general health."
+  },
+  "Anal warts": {
+    "symptoms": [
+      "small warts in the rectum appearing as tiny blemishes as small as pinhead",
+      "larger cauliflower-like protuberances",
+      "yellow, pink, or light brown in color",
+      "rarely painful or uncomfortable",
+      "painless bumps",
+      "itching in anal area",
+      "often completely unnoticed by infected individuals",
+      "typically 1-10 warts ranging from 0.5-1.9 cm² in size"
+    ],
+    "category": "infectious",
+    "description": "Anal warts, also known as condyloma acuminata, are small warts that can occur in the rectum. They are one of the most common sexually transmitted diseases (STD) in the United States. Young adults aged 17 to 33 years are at greatest risk. Roughly 90% of anal warts are caused by human papilloma virus (HPV) types 6 and 11, which are the least likely of over 60 HPV types to become cancerous. Anal warts are usually transmitted through direct sexual contact with someone infected with condyloma acuminata anywhere in the genital area (penis or vagina). Studies show that roughly 75% of those who engage in sexual contact with an infected person will develop warts within three months. Risk factors include smoking, oral contraceptive use, multiple sexual partners, early coital age, immunosuppression, and anal intercourse.",
+    "treatment": "Treatment options depend on wart size, location, patient preference, and physician experience. Options include: electrical cautery, surgical removal (excision) with 63-91% cure rates (highest success and lowest recurrence), laser surgery (requires anesthesia), electrocoagulation (for larger warts, most painful, may cause discharge or bleeding), and medications. Topical medications include: podophyllum resin (Podocon-25, Pod-Ben-25) applied weekly by physician (20-50% cure rate), podofilox (Condylox) self-applied twice daily for up to 4 weeks, trichloroacetic and bichloroacetic acids (80% concentration, caustic but less irritation), imiquimod 5% cream self-applied three times weekly for up to 16 weeks (clears warts within 8-10 weeks), and bleomycin (Blenoxane) injected into lesions by physician. Interferon drugs (alfa 2a and 2b) injected into lesions twice weekly for up to 8 weeks. Most cases require numerous treatments because HPV can live in surrounding tissue. Recurrence rates exceed 50% after one year. Follow-up visits every 3-6 months for up to 1.5 years recommended. Sexual partners should be examined. 5-fluorouracil may prevent recurrence if initiated within 1 month of wart removal."
+  },
+  "Anaphylaxis": {
+    "symptoms": [
+      "urticaria (hives)",
+      "swelling and irritation of tongue or mouth",
+      "swelling of sinuses",
+      "difficulty breathing",
+      "wheezing",
+      "cramping, vomiting, or diarrhea",
+      "anxiety or confusion",
+      "strong, very rapid heartbeat (palpitations)",
+      "loss of consciousness",
+      "airway constriction",
+      "skin and intestinal irritation",
+      "altered heart rhythms",
+      "complete airway obstruction (in severe cases)",
+      "shock (in severe cases)"
+    ],
+    "category": "immunologic",
+    "description": "Anaphylaxis is a rapidly progressing, life-threatening allergic reaction. It is a type of allergic reaction where the immune system responds to otherwise harmless substances from the environment. Unlike other allergic reactions, anaphylaxis can kill. Reactions may begin within minutes or even seconds of exposure and rapidly progress to cause airway constriction, skin and intestinal irritation, and altered heart rhythms. In severe cases, it can result in complete airway obstruction, shock, and death. Anaphylaxis is caused by the release of histamine and other chemicals from mast cells (white blood cells) when IgE antibodies on their surfaces bind with allergens. Common triggers include foods (fish, shellfish, nuts, seeds), insect venom (bees, wasps, hornets), drugs (penicillin, cephalosporins, streptomycin, insulin, aspirin, NSAIDs), vaccines, latex, and exposure to cold or exercise in some individuals. Anaphylaxis is more likely when allergens are introduced directly into the circulatory system by injection, but ingestion, inhalation, or skin contact can also cause it.",
+    "treatment": "Emergency treatment involves immediate injection of adrenaline (epinephrine) which constricts blood vessels and counteracts histamine effects. Oxygen may be given, as well as intravenous replacement fluids. Antihistamines may be used for skin rash, and aminophylline for bronchial constriction. If the upper airway is obstructed, placement of a breathing tube or tracheostomy tube may be needed. Prompt emergency medical attention and close monitoring reduces likelihood of death. Prevention requires avoidance of allergic triggers and use of Medic-Alert tags detailing drug allergies. People prone to anaphylaxis should carry an 'Epi-pen' or 'Ana-kit' containing an adrenaline dose ready for injection. For most people who receive rapid treatment, recovery is complete, but death is possible from severe anaphylaxis. The faster symptoms develop, the more severe the ultimate reaction is likely to be."
+  },
+  "Angina": {
+    "symptoms": [
+      "pressing pain or sensation of heaviness in chest area under the breast bone (sternum)",
+      "pain occasionally experienced in shoulder, arm, neck, or jaw regions",
+      "feeling of choking or suffocation",
+      "crushing heaviness sensation",
+      "discomfort or pressure localized in the chest",
+      "symptoms triggered by physical exertion, emotional stress, extreme temperatures, heavy meals, cigarette smoking, or alcohol",
+      "symptoms relieved within minutes by resting or taking angina medication"
+    ],
+    "category": "cardiovascular",
+    "description": "Angina, also called angina pectoris, is pain, discomfort, or pressure localized in the chest that is caused by an insufficient supply of blood (ischemia) to the heart muscle. It is often characterized by a feeling of choking, suffocation, or crushing heaviness. An episode of angina is not an actual heart attack, but rather pain that results from the heart muscle temporarily receiving too little blood. Episodes of angina seldom cause permanent damage to heart muscle. There are two main types: angina of effort (common disorder caused by narrowing of arteries/atherosclerosis, where coronary arteries provide adequate blood during rest but not during periods of exercise, stress, or excitement) and variant angina (uncommon, occurs at rest, caused by coronary artery muscle spasm of insufficient duration or intensity to cause heart attack). Patients with angina of effort have an increased risk of heart attack (myocardial infarction).",
+    "treatment": "Treatment begins with controlling risk factors: cigarette smoking, high blood pressure, high cholesterol, and obesity. Conservative treatment includes nitroglycerin (relieves symptoms by increasing diameter of blood vessels carrying blood to heart muscle, taken when discomfort occurs or is expected, either under tongue or as transdermal patch). Beta blockers or calcium channel blockers may be prescribed to decrease heart rate and workload. When conservative treatments are ineffective, surgical options include: coronary artery bypass surgery (grafting a blood vessel to bypass blocked artery) and balloon angioplasty (inserting catheter with tiny balloon to open narrowed sections). Alternative treatments include massage techniques, dietary and lifestyle adjustments (regular exercise, reduction of sugar and saturated fats, increase of dietary fiber). Garlic may help reduce cholesterol. Antioxidants (vitamin A/beta carotene, vitamin C, vitamin E, selenium) may limit oxidative damage to blood vessel walls. Prognosis depends on origin, type, severity, and general health. Patients should learn their angina pattern and seek immediate help if symptoms change significantly or resemble heart attack."
+  },
+  "Animal bite infections": {
+    "symptoms": [
+      "inflammation around the wound (redness and warmth)",
+      "pus exuding from the wound",
+      "swollen lymph glands near the wound site",
+      "fever",
+      "fatigue",
+      "rash",
+      "anxiety (in rabies)",
+      "hallucinations (in rabies)",
+      "muscle spasms (in rabies)",
+      "partial paralysis (in rabies)",
+      "hydrophobia (fear of water, in rabies)",
+      "other neurological symptoms as virus spreads to central nervous system (in rabies)",
+      "inflamed sore in area of bite or scratch (in cat-scratch disease)",
+      "swollen lymph nodes (in cat-scratch disease)"
+    ],
+    "category": "infectious",
+    "description": "Animal bite infections occur when bacteria or other pathogens from an animal's saliva are transmitted into a wound through a bite. Two to 4.5 million animal bites occur each year in the United States, with about 1% requiring hospitalization. Dog bites account for 80-85% of incidents, cats for about 10%, and other animals for 5-10%. Cat bites become infected more frequently (30-50%) than dog bites (15-20%) due to their needle-like fangs causing deep puncture wounds that are difficult to clean. Common bacteria include Pasteurella multocida (especially prominent in cat bites), Staphylococcus aureus, Pseudomonas species, and Streptococcus species. Other infectious diseases from animal bites include cat-scratch disease (caused by Bartonella henselae, affecting approximately 22,000 people annually in the US, mostly under age 21) and rabies (caused by a virus, with 35,000-50,000 deaths worldwide annually). Factors affecting infection rates include wound type, location, pre-existing health conditions (immunocompromised individuals are especially vulnerable), delay before treatment, and presence of foreign bodies.",
+    "treatment": "All wounds are cleaned and disinfected thoroughly. Bites to head and face usually receive sutures; puncture wounds are left open. If abscess forms, incision and drainage may be performed. Antibiotics are prescribed for infections or for prevention, commonly penicillin or amoxicillin with clavulanate potassium. For rabies: preexposure vaccination recommended for high-risk individuals (veterinarians, animal handlers); postexposure prophylaxis (PEP) for those bitten by unknown or potentially rabid animals consists of one vaccine at initial visit plus one dose of human immune globulin, with additional vaccines on days 3, 7, 14, and 28. No cure exists once rabies symptoms appear. Prognosis: full recovery usually follows bacterial infection treatment; rabies is almost always fatal once symptoms develop. Prevention includes supervising children with animals, avoiding unfamiliar animals, vaccinating pets, and reporting unusually aggressive or strange-acting animals to authorities."
+  },
+  "Ankylosing spondylitis": {
+    "symptoms": [
+      "low back and hip pain and stiffness",
+      "difficulty expanding the chest",
+      "pain in neck, shoulders, knees, and ankles",
+      "low-grade fever",
+      "fatigue",
+      "weight loss",
+      "progressive pain and stiffness of back progressing to chest and neck",
+      "eventual curving and inflexibility of whole back if bones fuse (bamboo spine)",
+      "inflammation of iris (iritis) in eyes",
+      "aortic valve disease (heart involvement)",
+      "scaly skin condition (psoriasis)",
+      "inflammation of small intestine (ileitis) or large intestine (colitis)"
+    ],
+    "category": "rheumatologic",
+    "description": "Ankylosing spondylitis (AS) is a form of arthritis characterized by chronic inflammation of the joints in the spine. It is also known as rheumatoid spondylitis or Marie-Strümpell disease. AS is a systemic disorder that may involve multiple organs including the eyes (causing iritis), heart (aortic valve disease), lungs, skin (psoriasis), and gastrointestinal tract (ileitis or colitis). Less than 1% of the population has AS; however, 20% of AS sufferers have a relative with the disorder. Genetics play an important role: more than 90% of patients have the HLA-B27 gene, but only 10-15% of those who inherit the gene develop the disease. AS is seen most commonly in males 30 years and older. The incidence in African Americans is about 25% of the incidence in Caucasians.",
+    "treatment": "There is no cure for AS. Nonsteroidal anti-inflammatory drugs (NSAIDs) like naproxen (Naprosyn) or indomethacin (Indocin) are used to relieve pain and stiffness. In severe cases, sulfasalazine (Azulfidine) or methotrexate (Rheumatrex) may be recommended. Corticosteroids are reserved for severe cases not responding to NSAIDs, used for short periods with gradual weaning to avoid side effects. Physical therapy exercises are prescribed to prevent stooped posture and breathing problems when the spine fuses and ribs are affected. Back braces may be used to prevent continued deformity. Surgery is reserved for severe cases to straighten and realign the spine or replace knee, shoulder, or hip joints. Alternative treatments include herbal remedies (white willow, yarrow, lobelia) to reduce inflammation, acupuncture for pain management, and homeopathic remedies (Bryonia, Rhus toxicodendron). The disease typically progresses for about 10 years then levels off; most patients can lead normal lives with treatment."
+  },
+  "Anorectal disorders": {
+    "symptoms": [
+      "swollen or varicose veins in anal canal and rectum (hemorrhoids)",
+      "inflamed, enlarged, or protruding tissue from anorectal area (hemorrhoids)",
+      "bleeding during bowel movements (hemorrhoids, anal fissure)",
+      "tear in lining of anus caused by hard bowel movement (anal fissure)",
+      "pain during bowel movements (anal fissure)",
+      "pus-forming infections in anorectal region (anorectal abscesses)",
+      "painful abscesses under skin (anorectal abscesses)",
+      "abnormal opening or channel from anorectal area to another part of body, usually discharging pus (anorectal fistula)",
+      "inflammation of internal mucosal lining of rectum (proctitis)",
+      "ulcers of rectal lining (proctitis)"
+    ],
+    "category": "gastrointestinal",
+    "description": "Anorectal disorders are a group of medical disorders that occur at the junction of the anal canal and the rectum. The anal canal (anus) is the opening at the bottom end of the digestive tract, combining external skin and digestive tract tissue, with many sensory nerves sensitive to pain. The rectum is the last section of the digestive tract with a mucus layer and few sensory nerves, making it relatively pain-insensitive. Types include: hemorrhoids (swollen or varicose veins in anal canal and rectum, often due to straining during bowel movements from constipation); anal fissure (tear in anal lining caused by hard bowel movements); anorectal abscesses (pus-forming infections in anorectal region); anorectal fistula (abnormal opening or channel from anorectal area to another body part, seen more frequently in males, associated with Crohn's disease, tuberculosis, cancer, diverticulitis, or following abscesses); and proctitis (inflammation of rectal mucosal lining, caused by sexually transmitted diseases like chlamydia and herpes, frequently seen in homosexual males).",
+    "treatment": "Hemorrhoids usually don't require treatment; most heal with stool softeners to relieve constipation. Enlarged hemorrhoid blood vessels can be surgically removed if severe. Anal fissures are treated with stool softeners to eliminate stress during bowel movements, allowing healing; surgery if not healing. Anorectal abscesses require cutting and draining the pus. Fistulas are treated surgically. Proctitis is usually treated with antibiotics. Diagnosis methods include visual skin inspection, digital rectal exam with gloved finger, anoscope (short instrument to view inside anus), proctoscope (longer rigid viewing tube of 6-10 inches), and sigmoidoscope (longer flexible tube to view up to two feet of large intestine). Tissue samples and material for microbial culture may be obtained during examination."
+  },
+  "Anorexia nervosa": {
+    "symptoms": [
+      "unrealistic fear of weight gain",
+      "self-starvation",
+      "conspicuous distortion of body image",
+      "amenorrhea (skipping at least three menstrual periods in a row in females who have begun to menstruate)",
+      "emaciated body",
+      "dry or yellowish skin",
+      "abnormally low blood pressure",
+      "abdominal pain",
+      "constipation",
+      "lack of energy",
+      "feeling chilly",
+      "lanugo (growth of downy body hair on chest and arms)",
+      "eroded tooth enamel (if vomiting)",
+      "Russell's sign (scars on back of hand from self-induced vomiting)",
+      "weight loss leading to body weight 15% or more below normal"
+    ],
+    "category": "psychiatric",
+    "description": "Anorexia nervosa is an eating disorder characterized by unrealistic fear of weight gain, self-starvation, and conspicuous distortion of body image. The name means 'nervous inability to eat.' DSM-IV defines two subtypes: restricting type (strict dieting and exercise without binge eating) and binge-eating/purging type (episodes of compulsive eating with or without self-induced vomiting and use of laxatives or enemas). Over 90% of patients are female, with peak age of onset 14-18 years. Incidence in the US has doubled since 1970, affecting 0.5-1% of Caucasian female adolescents. It has one of the highest mortality rates of any psychiatric disorder (approximately 10%). Causes include social influences (idealization of thinness, media stereotypes), occupational goals (dancers, models, athletes), genetic factors (increased risk if mother or sister has disorder), and psychological factors (rejection of sexual maturity, reaction to abuse, family dysfunction, perfectionism).",
+    "treatment": "Treatment requires both short and long-term measures involving dietitians, psychiatrists, and medical specialists. Hospitalization is recommended for those with weight 40%+ below normal, severe metabolic disturbance, severe binging/purging, psychosis, severe depression/suicide risk, or family crisis. Hospital treatment includes individual and group therapy, refeeding, and physical monitoring for 2-4 months. Extreme cases may require nasogastric tube feeding or hyperalimentation. Outpatient treatment includes supportive psychotherapy, behavioral approaches, individual/group therapy, family therapy, and self-help groups. Medications include antidepressants, antianxiety drugs, selective serotonin reuptake inhibitors (Prozac may help maintain weight), and lithium carbonate. Prognosis: 40-60% make good physical and social recovery; 75% gain weight. Mortality rate approximately 10% from starvation, electrolyte imbalance, heart failure, or suicide. About 50% of patients continue to have serious psychiatric problems after weight stabilization."
+  },
+  "Anosmia": {
+    "symptoms": [
+      "lack of sense of smell",
+      "decreased sense of smell",
+      "patients may wrongly complain of lack of taste (ageusia) while retaining ability to distinguish salt, sweet, sour, and bitter"
+    ],
+    "category": "neurologic",
+    "description": "Anosmia means lack of the sense of smell. It may also refer to a decreased sense of smell. It originates from the first cranial nerves (olfactory nerves) which sit at the base of the brain's frontal lobes, behind the eyes and above the nose. Inhaled airborne chemicals stimulate these nerves. The most common cause is nasal occlusion from rhinitis (inflammation of nasal membranes) caused by irritants such as allergens, infections, cigarette smoke, and air pollutants. Nasal polyps (growths on nasal membranes) can also block nasal passages. Head injury or, rarely, certain viral infections can damage or destroy olfactory nerves. Other smell aberrations include distorted, intensified, or hallucinated smells, which usually indicate brain malfunction.",
+    "treatment": "First step is cessation of smoking. Reducing exposure to nasal irritants and treating respiratory allergies or chronic upper respiratory infections is beneficial. Corticosteroids are particularly helpful. Alternative treatments include: treating rhinitis with herbal mast cell stabilizers and herbal decongestants; removing environmental irritants or food allergens causing chronic rhinitis; nasal steams with essential oils for blockage relief; naso-specific therapy for realigning nasal cavities; botanical medicine and hydrotherapy for polyp blockage; homeopathic medicine for intensified sense of smell. Prognosis: excellent if caused by nasal inflammation; much more difficult if caused by nerve damage. Diagnosis involves testing each nostril separately with non-irritating odors (perfume, lemon, vanilla, coffee), examining for polyps and rhinitis, and possibly head imaging studies to detect brain injury, sinus infection, or tumor."
+  },
+  "Anoxia": {
+    "symptoms": [
+      "confusion (in severe cases)",
+      "stupor or coma (state of unconsciousness)",
+      "seizures",
+      "myoclonic jerks (involuntary muscle spasms or twitches)",
+      "neck stiffness",
+      "increased breathing rate (in hypoxia)",
+      "lightheadedness (in hypoxia)",
+      "dizziness (in hypoxia)",
+      "tingling or warm sensation (in hypoxia)",
+      "sweating (in hypoxia)",
+      "reduced field of vision (in hypoxia)",
+      "sleepiness (in hypoxia)",
+      "bluish tint to skin, particularly fingertips and lips (in hypoxia)",
+      "behavior changes, often inappropriate sense of euphoria (in hypoxia)",
+      "mental confusion (during recovery)",
+      "personality changes (during recovery)",
+      "amnesia or other types of memory loss (during recovery)",
+      "hallucinations (during recovery)",
+      "persistent myoclonus (during recovery)"
+    ],
+    "category": "respiratory/cardiovascular",
+    "description": "Anoxia is a condition characterized by an absence of oxygen supply to an organ or a tissue. If the condition does not involve total oxygen deprivation, it is often called hypoxia. There are five types: hypoxemic anoxia (occurs when oxygen pressure outside body is too low for hemoglobin to become fully loaded with oxygen, as in high altitude or suffocation); anemic anoxia (results from decrease in hemoglobin or red blood cells due to iron deficiency, hemorrhage, or autoimmune disease); affinity anoxia (defect in blood chemistry prevents hemoglobin from picking up normal amounts of oxygen); stagnant anoxia (interference with blood flow despite normal blood and oxygen-carrying abilities, caused by heart disease, cold exposure, restricted circulation, or ergot poisoning); and histotoxic anoxia (tissue's reduced ability to accept and use oxygen despite normal oxygen in bloodstream, caused by cyanide poisoning, narcotics, alcohol, formaldehyde, acetone, toluene, or certain anesthetics). Anoxia can be caused by heart attack, severe asthma, emphysema, smoke or carbon monoxide inhalation, anesthesia exposure, poisoning, strangulation, near-drowning, or high altitude exposure. It is a particular problem in newborns during difficult births.",
+    "treatment": "Immediate restoration of tissue oxygen levels by supplementing patient's air supply with 100% oxygen is a common first step. Secondary steps include support of cardiovascular system through drugs, treatment of lung disease, transfusions, or administration of antidotes for poisoning as appropriate. Prognosis depends on ability to treat underlying cause and extent of injury to brain (the organ most sensitive to reduced oxygen intake). Recovery varies with amount of injury sustained. During recovery, psychological and neurological abnormalities may appear, persist, and improve. Hypoxemic anoxia can be prevented by using supplemental oxygen at high altitudes and recognizing early symptoms of altitude sickness. Anemic hypoxia can be prevented with iron supplements. Maintaining cardiovascular health through proper diet and exercise helps prevent stagnant anoxia. Avoiding toxic chemicals prevents histotoxic anoxia."
+  },
+  "Anthrax": {
+    "symptoms": [
+      "cutaneous anthrax: itchy raised area like insect bite at site of bacterial entry through cut or abrasion",
+      "cutaneous anthrax: inflammation around raised area within 1-2 days",
+      "cutaneous anthrax: blister forms around area of dying tissue with black center",
+      "cutaneous anthrax: shivering and chills",
+      "inhalation anthrax: flu-like symptoms (fever, fatigue, headache, shortness of breath)",
+      "inhalation anthrax: progression to bronchitis with difficulty breathing",
+      "inhalation anthrax: eventual state of shock",
+      "intestinal anthrax: nausea and vomiting",
+      "intestinal anthrax: loss of appetite",
+      "intestinal anthrax: fever",
+      "intestinal anthrax: abdominal pain",
+      "intestinal anthrax: vomiting of blood",
+      "intestinal anthrax: severe bloody diarrhea"
+    ],
+    "category": "infectious",
+    "description": "Anthrax is a bacterial infection caused by Bacillus anthracis that primarily affects livestock but can occasionally spread to humans. The bacterium produces spores that can remain dormant for years in soil and on animal products (hides, wool, hair, bones). The name comes from Greek word meaning 'coal' because of the characteristic coal-black sore in the most common form. In humans, the disease is almost always an occupational hazard for those handling animal hides (farmers, butchers, veterinarians) or sorting wool. It can also be contracted by eating meat from contaminated animals. There are three forms: cutaneous anthrax (mildest form, occurs when bacteria enter cut or abrasion), inhalation anthrax (rare, fatal form attacking lungs, contracted by breathing spores), and intestinal anthrax (rare, often-fatal form from eating meat from infected animals). Anthrax is most common in agricultural areas of South/Central America, southern/eastern Europe, Asia, Africa, Caribbean, and Middle East. In the US, cases are rare and most reported in Texas, Louisiana, Mississippi, Oklahoma, and South Dakota. The largest US outbreak occurred in 1957 (nine cases, four deaths from pulmonary form).",
+    "treatment": "In early stages, anthrax is curable with high doses of penicillin. Other effective antibiotics include erythromycin, tetracycline, or chloramphenicol (especially for those allergic to penicillin). Newer antibiotics like ciprofloxacin and some cephalosporins may also be effective. Although cutaneous anthrax may be cured with a single antibiotic dose, continued treatment is important to avoid serious complications like meningitis. Prognosis: untreated anthrax is often fatal; with treatment, 10-20% die from cutaneous anthrax if untreated; all inhalation anthrax patients die if untreated; intestinal anthrax is fatal 25-75% of the time. Prevention includes widespread animal vaccination, disinfection of animal products, anthrax vaccine for high-risk professions (93% effective, requiring initial three injections two weeks apart, boosters at 6, 12, and 18 months, then annually). About 30% of vaccinated individuals may have mild local reactions. Travelers to endemic areas should avoid contact with livestock or animal products and avoid eating improperly prepared meat."
+  },
+  "Antibiotic-associated colitis": {
+    "symptoms": [
+      "lower abdominal cramps",
+      "increased need to pass stool",
+      "watery diarrhea",
+      "general ill feeling",
+      "fatigue",
+      "abdominal pain",
+      "fever (up to 104-105°F / 40-40.5°C in severe cases)",
+      "nausea and vomiting (in pseudomembranous enterocolitis)",
+      "large amounts of watery diarrhea (in pseudomembranous enterocolitis)"
+    ],
+    "category": "gastrointestinal",
+    "description": "Antibiotic-associated colitis, also called antibiotic-associated enterocolitis, is an inflammation of the intestines that sometimes occurs following antibiotic treatment and is caused by toxins produced by the bacterium Clostridium difficile. Clostridia difficile are normally found in the intestines of 5% of healthy adults, and people can also acquire the bacteria in hospitals or nursing homes. When antibiotics kill most resident intestinal bacteria, Clostridium difficile grows rapidly and produces toxins that damage the inner intestinal wall. Although all antibiotics can cause this disease, it is most commonly caused by clindamycin (Cleocin), ampicillin (Omnipen), amoxicillin (Amoxil, Augmentin, Wymox), and cephalosporins. Symptoms can occur during antibiotic treatment or within four weeks after treatment stops. In approximately half of cases, the condition progresses to pseudomembranous enterocolitis where pseudomembranes (collections of white blood cells, mucus, and fibrin) are excreted in stools. At-risk individuals include the elderly, severely ill, immunocompromised, those with poor hygiene, and long-term hospitalized patients. The Clostridium difficile toxin is found 20-100 times more frequently in persons over 60 than in those 10-20 years old.",
+    "treatment": "First step is encouraging fluid replacement to prevent dehydration. For mild cases, stopping the causative antibiotic may allow normal intestinal bacteria to repopulate, resolving diarrhea within two weeks. Most patients require another antibiotic to control Clostridium difficile, usually vancomycin (Vancocin) or metronidazole (Flagyl or Protostat) taken orally four times daily for 10-14 days. After treatment, 15-20% of patients relapse within one to five weeks. Mild relapses may go untreated; severe relapses require another antibiotic course. Cholestyramine resin (Questran or Prevalite) may be given - bacterial toxins stick to the resin and are passed in stool (note: vancomycin also sticks to resin, so cannot be taken simultaneously). Serious disease may require hospitalization for monitoring, treatment, and rehydration. Alternative treatment includes supplements containing Lactobacillus acidophilus, Lactobacillus bifidus, and Streptococcus faecium to repopulate healthy intestinal microorganisms. Complications include severe dehydration, electrolyte imbalance, low blood pressure, edema, toxic megacolon, and intestinal perforation. Prognosis is excellent with appropriate treatment, though relapses can occur. Very severe colitis can be fatal in elderly or those with serious underlying illness like cancer."
+  },
+  "Anxiety": {
+    "symptoms": [
+      "somatic: headaches, dizziness or lightheadedness, nausea and vomiting, diarrhea, tingling, pale complexion, sweating, numbness, difficulty breathing, tightness in chest, neck, shoulders, or hands",
+      "behavioral: pacing, trembling, general restlessness, hyperventilation, pressured speech, hand wringing, finger tapping",
+      "cognitive: recurrent or obsessive thoughts, feelings of doom, morbid or fear-inducing thoughts, confusion, inability to concentrate",
+      "emotional: tension or nervousness, feeling hyper or keyed up, feelings of unreality, panic, or terror",
+      "defense mechanisms: repression (pushing anxious thoughts out of awareness), displacement (attaching anxiety to different object), rationalization, somatization (physical complaints), delusion formation"
+    ],
+    "category": "psychiatric",
+    "description": "Anxiety is a multisystem response to a perceived threat or danger, reflecting a combination of biochemical changes, personal history and memory, and social situation. It is important to distinguish between anxiety as a feeling and an anxiety disorder as a psychiatric diagnosis. Anxiety differs from fear in that fear is a direct focused response to a specific event, while anxiety is often unfocused, vague, and hard to pin down (free-floating anxiety). Causes include physical factors (autonomic nervous system response, diseases like Cushing's syndrome, thyroid disorders, respiratory distress, mitral valve prolapse), medications (birth control pills, thyroid drugs, asthma drugs, corticosteroids, caffeine), withdrawal from drugs, learned associations from childhood development, symbolization, phobias (affecting 10-11% of population), social and environmental stressors, and existential awareness of mortality.",
+    "treatment": "Treatment varies based on severity and cause. Medications include: anxiolytics (benzodiazepines like Librium and Valium, barbiturates like phenobarbital, buspirone which doesn't cause dependence); antidepressants (SSRIs like Prozac and Paxil for OCD and panic disorder, tricyclics like imipramine, MAO inhibitors like phenelzine); and beta-blockers (propranolol, atenolol for social phobia). Psychotherapy options include insight-oriented therapy, supportive psychotherapy, cognitive-behavioral therapy (CBT) to identify triggers and gradual exposure, and relaxation training including breathing exercises. Alternative treatments include meditation, mindfulness, hydrotherapy, yoga, aikido, t'ai chi, dance therapy, homeopathy, traditional Chinese medicine (acupuncture, herbal therapy), and aromatherapy. Psychosurgery is very rarely recommended, only for severe OCD when all other treatments fail. Prognosis depends on specific disorder, patient age, sex, general health, living situation, belief system, social support, and treatment response."
+  },
+  "Anxiety disorders": {
+    "symptoms": [
+      "panic attacks coupled with fear of recurrence (panic disorders)",
+      "fear of places or situations where escape might be difficult (agoraphobia)",
+      "intense irrational fear of specific object or situation leading to avoidance (phobias)",
+      "fear of being humiliated, judged, or scrutinized in social situations (social phobia)",
+      "unwanted, intrusive, persistent thoughts (obsessions)",
+      "repetitive behaviors reflecting attempts to control anxiety (compulsions)",
+      "symptomatic reactions to traumatic events (stress disorders)",
+      "excessive anxiety and worry about multiple events or activities (generalized anxiety disorder)",
+      "separation anxiety excessive or inappropriate for child's age (separation anxiety disorder)",
+      "school avoidance (in children with separation anxiety)"
+    ],
+    "category": "psychiatric",
+    "description": "The anxiety disorders are a group of mental disturbances characterized by anxiety as a central or core symptom. They are the most common form of mental disturbance in the United States, affecting an estimated 28 million persons annually. DSM-IV defines twelve types of anxiety disorders grouped into seven categories: panic disorders with or without agoraphobia (panic attacks with fear of recurrence; agoraphobia involves fear of places where escape might be difficult); phobias (specific phobias - intense irrational fear of specific objects; social phobia - fear of humiliation or scrutiny); obsessive-compulsive disorder (OCD - unwanted intrusive thoughts and repetitive behaviors, affecting 2-3% of population); stress disorders (post-traumatic stress disorder PTSD and acute stress disorder - symptomatic reactions to traumatic events); generalized anxiety disorder (GAD - most commonly diagnosed, occurs most frequently in young adults); anxiety disorders due to physical causes (medical conditions or substance abuse); and separation anxiety disorder (specific to children, excessive anxiety regarding separation from home or family). OCD affects males and females equally; GAD, panic disorder, and specific phobias affect women more frequently. GAD and panic disorders typically develop in young adults; phobias and OCD can begin in childhood.",
+    "treatment": "Treatment typically combines medications and psychotherapy. Medications include anxiolytics (benzodiazepines like Librium and Valium, buspirone which doesn't cause dependence), antidepressants (SSRIs like Prozac and Paxil for OCD and panic disorder, tricyclics like imipramine, MAO inhibitors like phenelzine), and beta-blockers (propranolol, atenolol for social phobia). Psychotherapy approaches include cognitive-behavioral therapy (CBT) to identify triggers and gradual exposure, insight-oriented therapy, and supportive psychotherapy. Alternative treatments include meditation, mindfulness training, hydrotherapy, yoga, aikido, t'ai chi, dance therapy, homeopathy, traditional Chinese medicine (acupuncture, herbal therapy), and aromatherapy. Prognosis depends on specific disorder, severity, causes, and patient's degree of control. Prevention involves cognitive therapy and meditation/mindfulness training to lower long-term anxiety levels. Untreated anxiety disorders may progress to panic attacks, phobias, depression, and may lead to alcohol or drug addiction as patients attempt to self-medicate symptoms."
+  },
+  "Aortic aneurysm": {
+    "symptoms": [
+      "chest pain (as aneurysm enlarges)",
+      "shoulder pain",
+      "neck pain",
+      "lower back pain",
+      "abdominal pain",
+      "hip pain",
+      "painful abdominal aortic aneurysm usually means imminent rupture",
+      "often no noticeable symptoms, especially thoracic aortic aneurysms"
+    ],
+    "category": "cardiovascular",
+    "description": "An aortic aneurysm is an abnormal bulging or swelling of a portion of the aorta, the large blood vessel that carries oxygen-rich blood away from the heart to the rest of the body. The aorta has three wall layers: thin inner layer, muscular middle layer (providing flexibility), and fiber-like outer layer (providing strength). Three main types occur: fusiform aneurysm (all three layers affected along extended area, appearing as large bulging region), dissecting aneurysm (weakness between inner and outer layers, blood collects between layers), and saccular aneurysm (damage to only middle layer, sack-like bulge forms). Aneurysms occur in different portions: thoracic aortic aneurysms (in chest region) and abdominal aortic aneurysms (in abdominal region, more common in men). Most abdominal aortic aneurysms are caused by atherosclerosis (fat buildup in inner wall). Other causes include breakdown of muscular middle layer, high blood pressure, direct chest injury, and rarely bacterial infection.",
+    "treatment": "Small aneurysms should be monitored for growth rate. Large aneurysms require consideration for surgical repair, typically by cutting out the bulging section and sewing Dacron fiber material into the vessel wall. Only 1-2% of people die from surgical repair. However, if untreated and rupture occurs, less than half survive. The challenge for physicians is deciding when or if to perform preventive surgery. Prevention involves lifestyle and dietary changes to lower blood pressure and blood fat levels, slowing aneurysm development. Diagnosis is often made through x-ray studies when chest, abdominal, or back pain is severe, or incidentally during routine examinations."
+  },
+  "Aortic dissection": {
+    "symptoms": [
+      "sudden, intense pain described as tearing, ripping, or stabbing",
+      "pain frequently felt in both chest and back (between shoulder blades)",
+      "pain proportional to length of dissection",
+      "pain so intense it can immobilize patient and cause falling to ground",
+      "reduced or absent pulse in extremities",
+      "murmur may be heard if dissection is close to heart"
+    ],
+    "category": "cardiovascular",
+    "description": "Aortic dissection is a rare, but potentially fatal, condition in which blood passes through the inner lining and between the layers of the aorta. The dissecting aorta usually does not burst, but has an abnormal second channel within it. A defect in the inner lining allows an opening or tear to develop. Since the aorta is an area of high blood pressure, pressure forces the tear to open, allowing blood to pass through and split (dissect) the middle layer, creating a new channel. The channel grows over time and can close off connection points to other arteries, leading to heart attack, strokes, abdominal pain, and nerve damage. Blood may leak from the dissection and collect in the chest and around the heart. A second mechanism is medial hemorrhage (bleeding in the middle layer that spills through inner lining). Approximately 2,000 cases occur yearly in the United States. Causes include high blood pressure, Marfan's disease, Ehlers-Danlos syndrome, connective tissue diseases, congenital heart defects, and accidental occurrence following catheter insertion, trauma, or surgery.",
+    "treatment": "Immediate treatment due to potentially fatal nature. Drugs are administered to reduce blood pressure and heart rate. For small dissections, drug therapy alone may be used. In other cases, surgery is performed to remove damaged sections and reconstruct the vessel using a synthetic graft. Long-term treatment with blood pressure reducing drugs is usually given even after surgery. Prognosis: death can occur within hours. Approximately 75% of untreated people die within two weeks. Of those treated, 40% survive more than 10 years. Diagnosis is based on characteristic pain description, physical findings, chest x-rays, ultrasound, angiograms with contrast dye, and CT scans to visualize the dissection."
+  },
+  "Aortic valve insufficiency": {
+    "symptoms": [
+      "uncomfortable pounding of the heart when lying down",
+      "very rapid or hard heartbeat (palpitations)",
+      "shortness of breath",
+      "chest pain",
+      "swelling of liver, ankles, and belly (if untreated for very long times)",
+      "often remains unnoticed for 10-15 years"
+    ],
+    "category": "cardiovascular",
+    "description": "Aortic valve insufficiency, also known as aortic valve regurgitation, is a condition where the aortic valve becomes leaky, causing blood to flow backwards into the left ventricle. The aortic valve separates the left ventricle (the heart's largest pumping chamber) from the aorta, the large artery that carries oxygen-rich blood to the rest of the body. When the valve cannot properly close after blood leaves the left ventricle, more blood flows back into the ventricle with each contraction, causing overfilling. This larger-than-normal blood volume puts pressure on the heart walls, causing the heart muscle to increase in thickness (hypertrophy). If thickening continues, permanent heart damage can occur. About 75% of people with this condition are men. Causes include birth defects, abnormal widening of the aorta (from high blood pressure or other conditions), rheumatic fever, and rarely syphilis. Rheumatic diseases have been the main cause in both men and women.",
+    "treatment": "Treatment depends on severity. Drugs can help manage the condition before it worsens, including diuretics (water removal), blood pressure lowering drugs, and medications to help the heart beat more effectively. Reducing salt intake helps lower fluid retention and improves heart efficiency. In severe cases with significant valve malfunction and heart dysfunction, surgical valve replacement is the treatment of choice. Replacement options include man-made valves or valves taken from pig hearts. While drug treatment can delay the need for surgery, it's important to replace the faulty valve before heart muscle damage becomes irreversible. Diagnosis is made through physical examination (listening to heart sounds), chest x-ray, electrocardiogram (ECG), and echocardiogram (sound wave imaging of heart and valves)."
+  },
+  "Aortic valve stenosis": {
+    "symptoms": [
+      "chest pain",
+      "blackouts (fainting)",
+      "difficulty breathing",
+      "mild stenosis may produce no symptoms at all"
+    ],
+    "category": "cardiovascular",
+    "description": "Aortic valve stenosis is a condition where the aortic valve, located between the aorta and left ventricle of the heart, is narrower than normal size. A normal aortic valve allows free flow of blood from the left ventricle to the aorta. When narrowed, blood flow is impeded, causing increased strain on the heart. This can lead to left ventricle enlargement and malfunction, resulting in reduced blood supply to heart muscle and body, as well as fluid buildup in the lungs. Causes include birth defects in valve formation, calcium deposits forming on the valve with aging (causing stiffness and narrowing), and rheumatic fever.",
+    "treatment": "Treatment depends on symptoms and heart function. Balloon catheterization (inserting a deflated balloon through arteries to the valve and inflating it) can open the valve without surgery, but this is often temporary. In severe stenosis, heart valve replacement is recommended through open-heart surgery. Replacement options include mechanical valves, valves from pigs, or moving the patient's pulmonary valve to the aortic position and replacing the pulmonary valve with a mechanical one. Anyone with aortic stenosis needs antibiotics (amoxicillin, erythromycin, or clindamycin) before dental and other surgical procedures to prevent heart valve infection. Diagnosis involves listening for heart murmurs, ECG, chest x-ray (showing left ventricle enlargement, calcium deposits, lung congestion), echocardiography (showing valve thickening and function), and cardiac catheterization with contrast dye to confirm stenosis and gauge severity. Prognosis: with surgical repair, disease is curable. Mild stenosis patients usually lead normal lives; moderate stenosis patients should avoid vigorous activity; severe untreated disease leads to death within 2-4 years once symptoms start. No prevention exists."
+  }
+}
